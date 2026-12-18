@@ -1,0 +1,25 @@
+{
+  "package": "cloud-gpu-finops",
+  "license": "MIT",
+  "generated_at": "2026-12-18",
+  "files": [
+    {
+      "path": "gpu_roofline_catalog.json",
+      "sha256": "710650dccc547b37ba2ec6ad13d7f00115a99c5d2bbe969741e569f788531d36",
+      "bytes": 12330,
+      "description": "24 GPU hardware roofline records (VRAM, memory bandwidth, FP16/FP8 compute, TDP)"
+    },
+    {
+      "path": "cloud_egress_storage_tariffs.json",
+      "sha256": "9c28b51727caefc351b78b2cb66d41bbcfd82eb6e8ef6fa1976bd6b04577fd28",
+      "bytes": 9617,
+      "description": "24 cloud egress and object storage pricing tier records"
+    },
+    {
+      "path": "nacha_sec_and_return_codes.json",
+      "sha256": "460df040e82bc2b5b701bdc461d53180700a0e2ec7963126ae3c4e4e6a385785",
+      "bytes": 16938,
+      "description": "51 NACHA ACH SEC and R01-R85 return code definitions"
+    }
+  ]
+}

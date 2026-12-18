@@ -1,36 +1,45 @@
-# Xavier Tooling LLC
+# Xavier Tooling LLC — Open-Data Reference Tables & Storefront Index
 
-Independent software studio in Erie, Pennsylvania. We build **476 free, deterministic, browser-local calculators** across 8 vertical web hubs covering engineering, cloud FinOps, hardware fabrication, and consumer audits.
+Independent software studio in Erie, Pennsylvania. We build **660+ free, deterministic, browser-local calculators** across 8 vertical web hubs covering engineering, cloud FinOps, hardware fabrication, home energy, and consumer audits.
 
 Every tool runs locally in browser memory. No user files leave the device, no accounts are required, and no runtime AI guesses sit inside the math.
 
-## Live Storefront Portfolio (476 Tools)
+## Open-Data Reference Packages (MIT License)
 
-| Storefront | Domain | Focus | Tools | Machine Index |
-| :--- | :--- | :--- | :---: | :--- |
-| **BenchRuler** | [benchruler.com](https://benchruler.com/) | PCB CAM, Electronics, Studio Audio, RF & Lab Fabrication | 107 | [`llms.txt`](https://benchruler.com/llms.txt) |
-| **ByteToBill** | [bytetobill.com](https://bytetobill.com/) | Cloud FinOps, GPU VRAM, Postgres & Developer Infrastructure | 87 | [`llms.txt`](https://bytetobill.com/llms.txt) |
-| **WallToWatt** | [walltowatt.com](https://walltowatt.com/) | Home Solar, Electrical, HVAC, Wi-Fi & Appliance Physics | 77 | [`llms.txt`](https://walltowatt.com/llms.txt) |
-| **FeeLeaks** | [feeleaks.com](https://feeleaks.com/) | B2B E-Commerce Fees, 3PL Shipping, SaaS & Payroll Audits | 64 | [`llms.txt`](https://feeleaks.com/llms.txt) |
-| **GarageRuler** | [garageruler.com](https://garageruler.com/) | Automotive, EV Towing, Camper Van Solar & Marine Systems | 48 | [`llms.txt`](https://garageruler.com/llms.txt) |
-| **WalletTraps** | [wallettraps.com](https://wallettraps.com/) | Household Statutory Cliffs, MVNO Tiers, Lab & Rx Audits | 47 | [`llms.txt`](https://wallettraps.com/llms.txt) |
-| **EverydayRuler** | [everydayruler.com](https://everydayruler.com/) | Sleep Ergonomics, CPAP, Travel Fit, Reef & Kitchen Physics | 28 | [`llms.txt`](https://everydayruler.com/llms.txt) |
-| **TrailPhysics** | [trailphysics.com](https://trailphysics.com/) | Bike Fit, Gravel Gear, Trail & Endurance Telemetry | 18 | [`llms.txt`](https://trailphysics.com/llms.txt) |
+Machine-readable, SHA-256 verified JSON tables extracted directly from our production deterministic engines:
 
-## Developer & AI-Crawler Index (`llms.txt` & `.md` Twins)
+| Package | Datasets | Coverage | Interactive Hub |
+| :--- | :---: | :--- | :--- |
+| [`datasets/cloud-gpu-finops/`](datasets/cloud-gpu-finops/) | 3 JSON | GPU VRAM & roofline specs, cloud egress/storage tariffs, NACHA ACH return codes | [bytetobill.com](https://bytetobill.com/) |
+| [`datasets/hardware-engineering-tables/`](datasets/hardware-engineering-tables/) | 3 JSON | AS568/JIS O-ring groove dimensions & elastomers, FCC/CISPR 32 EMC limits, PCB fab DRC & IPC-2221 constants | [benchruler.com](https://benchruler.com/) |
+| [`datasets/home-energy-reference-data/`](datasets/home-energy-reference-data/) | 5 JSON | 50-state DSIRE/IRA electrification rebates, ASHRAE climate zones, DOE CCMS heat pumps, EIA TOU tariffs, EV dimensions | [walltowatt.com](https://walltowatt.com/) |
 
-Every storefront exposes a clean, static machine-readable catalog for developers, documentation pipelines, and AI agents:
+Verify all dataset SHA-256 checksums locally:
 
-- **Hub Catalogs:** Fetch `/llms.txt` on any domain above for structured summaries and direct tool links.
-- **Markdown Twins:** Append `.md` to tool routes listed in each `llms.txt` (or fetch `/sitemap.xml`) for clean, zero-JS specification text, formula sources, and threshold tables.
+```bash
+python3 scripts/verify_manifests.py
+```
 
-## Engineering & Testing Standards
+## Live Storefront Portfolio (8 Hubs)
 
-- **Pure Client-Side Rules:** Strict TypeScript (`strict: true`) and WebWorker calculation modules grounded in public technical and statutory references (NEC, ASHRAE, IPC-2221, FHWA, SAE, ABYC, IRS/FTC).
-- **Automated Verification:** Biome lint/format, Vitest unit tests, 10,000-run `fast-check` property fuzzing, golden-fixture regression suites, and Playwright zero-PII network proofs.
+| Storefront | Domain | Focus | Machine Index |
+| :--- | :--- | :--- | :--- |
+| **BenchRuler** | [benchruler.com](https://benchruler.com/) | PCB CAM, Electronics, Studio Audio, RF & Lab Fabrication | [`llms.txt`](https://benchruler.com/llms.txt) |
+| **ByteToBill** | [bytetobill.com](https://bytetobill.com/) | Cloud FinOps, GPU VRAM, Postgres & Developer Infrastructure | [`llms.txt`](https://bytetobill.com/llms.txt) |
+| **WallToWatt** | [walltowatt.com](https://walltowatt.com/) | Home Solar, Electrical, HVAC, Wi-Fi & Appliance Physics | [`llms.txt`](https://walltowatt.com/llms.txt) |
+| **FeeLeaks** | [feeleaks.com](https://feeleaks.com/) | B2B E-Commerce Fees, 3PL Shipping, SaaS & Payroll Audits | [`llms.txt`](https://feeleaks.com/llms.txt) |
+| **TrailPhysics** | [trailphysics.com](https://trailphysics.com/) | Bike Fit, Gravel Gear, Golf, Trail & Endurance Telemetry | [`llms.txt`](https://trailphysics.com/llms.txt) |
+| **GarageRuler** | [garageruler.com](https://garageruler.com/) | Automotive, EV Towing, Camper Van Solar & Marine Systems | [`llms.txt`](https://garageruler.com/llms.txt) |
+| **WalletTraps** | [wallettraps.com](https://wallettraps.com/) | Household Statutory Cliffs, MVNO Tiers, Lab & Rx Audits | [`llms.txt`](https://wallettraps.com/llms.txt) |
+| **EverydayRuler** | [everydayruler.com](https://everydayruler.com/) | Sleep Ergonomics, CPAP, Travel Fit, Reef & Kitchen Physics | [`llms.txt`](https://everydayruler.com/llms.txt) |
+
+## Engineering & Verification Standards
+
+- **Pure Client-Side Rules:** Strict TypeScript (`strict: true`) and WebWorker calculation modules grounded in public technical and statutory references (NEC, ASHRAE, IPC-2221, FCC/CISPR, FHWA, SAE, ABYC, IRS/FTC).
 - **Privacy & Hosting:** Static edge delivery on Cloudflare Pages, strict Content Security Policy (`connect-src 'none'` on tool pages), cookieless aggregate analytics, and clear FTC 16 CFR Part 255 disclosures above affiliate links.
 
 ## Contact
 
-- **Partnerships & Affiliate Inquiries:** `ops@walltowatt.com`
+- **Partnerships & Inquiries:** `partners@xaviertooling.com`
 - **Entity:** Xavier Tooling LLC, 502 W 7th St, Ste 100, Erie, PA 16502
+- **License:** MIT ([LICENSE](LICENSE))

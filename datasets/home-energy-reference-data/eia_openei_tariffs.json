@@ -1,0 +1,111 @@
+[
+  {
+    "tariff_id": "PGE_ETOUC_2026",
+    "utility_name": "Pacific Gas & Electric (E-TOU-C)",
+    "iana_timezone": "America/Los_Angeles",
+    "zip3_prefixes": ["940", "941", "945", "950"],
+    "fixed_charge_cents_per_month": 1500,
+    "non_bypassable_rider_cents_per_kwh": 3,
+    "demand_charge_cents_per_kw": 0,
+    "summer_months": [6, 7, 8, 9],
+    "weekday_hourly_period_summer": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0
+    ],
+    "weekend_hourly_period_summer": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0
+    ],
+    "weekday_hourly_period_winter": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0
+    ],
+    "weekend_hourly_period_winter": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0
+    ],
+    "periods": [
+      { "period_id": "OFF_PEAK", "rate_cents_per_kwh": 49, "export_credit_cents_per_kwh": 8 },
+      { "period_id": "ON_PEAK", "rate_cents_per_kwh": 60, "export_credit_cents_per_kwh": 10 }
+    ],
+    "last_verified_iso": "2026-06-01"
+  },
+  {
+    "tariff_id": "PGE_EV2A_2026",
+    "utility_name": "Pacific Gas & Electric (EV2-A)",
+    "iana_timezone": "America/Los_Angeles",
+    "zip3_prefixes": ["940", "941", "945", "950"],
+    "fixed_charge_cents_per_month": 1500,
+    "non_bypassable_rider_cents_per_kwh": 3,
+    "demand_charge_cents_per_kw": 0,
+    "summer_months": [6, 7, 8, 9],
+    "weekday_hourly_period_summer": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 2, 2, 1, 1, 1
+    ],
+    "weekend_hourly_period_summer": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 2, 2, 1, 1, 1
+    ],
+    "weekday_hourly_period_winter": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 2, 2, 1, 1, 1
+    ],
+    "weekend_hourly_period_winter": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 2, 2, 1, 1, 1
+    ],
+    "periods": [
+      { "period_id": "SUPER_OFF_PEAK", "rate_cents_per_kwh": 31, "export_credit_cents_per_kwh": 6 },
+      { "period_id": "PARTIAL_PEAK", "rate_cents_per_kwh": 51, "export_credit_cents_per_kwh": 8 },
+      { "period_id": "ON_PEAK", "rate_cents_per_kwh": 62, "export_credit_cents_per_kwh": 10 }
+    ],
+    "last_verified_iso": "2026-06-01"
+  },
+  {
+    "tariff_id": "PGE_FLAT_TIERED_2026",
+    "utility_name": "Pacific Gas & Electric (Flat Baseline E-1)",
+    "iana_timezone": "America/Los_Angeles",
+    "zip3_prefixes": ["940", "941", "945", "950"],
+    "fixed_charge_cents_per_month": 1500,
+    "non_bypassable_rider_cents_per_kwh": 3,
+    "demand_charge_cents_per_kw": 0,
+    "summer_months": [6, 7, 8, 9],
+    "weekday_hourly_period_summer": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    "weekend_hourly_period_summer": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    "weekday_hourly_period_winter": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    "weekend_hourly_period_winter": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    "periods": [
+      { "period_id": "OFF_PEAK", "rate_cents_per_kwh": 41, "export_credit_cents_per_kwh": 6 }
+    ],
+    "last_verified_iso": "2026-06-01"
+  },
+  {
+    "tariff_id": "COMED_HOURLY_2026",
+    "utility_name": "ComEd Hourly / Basic",
+    "iana_timezone": "America/Chicago",
+    "zip3_prefixes": ["606", "600", "601", "605"],
+    "fixed_charge_cents_per_month": 1400,
+    "non_bypassable_rider_cents_per_kwh": 2,
+    "demand_charge_cents_per_kw": 0,
+    "summer_months": [6, 7, 8, 9],
+    "weekday_hourly_period_summer": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 2, 2, 2, 1, 0, 0, 0, 0
+    ],
+    "weekend_hourly_period_summer": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0
+    ],
+    "weekday_hourly_period_winter": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0
+    ],
+    "weekend_hourly_period_winter": [
+      0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+    ],
+    "periods": [
+      { "period_id": "SUPER_OFF_PEAK", "rate_cents_per_kwh": 8, "export_credit_cents_per_kwh": 4 },
+      { "period_id": "PARTIAL_PEAK", "rate_cents_per_kwh": 14, "export_credit_cents_per_kwh": 5 },
+      { "period_id": "ON_PEAK", "rate_cents_per_kwh": 22, "export_credit_cents_per_kwh": 7 }
+    ],
+    "last_verified_iso": "2026-06-01"
+  }
+]

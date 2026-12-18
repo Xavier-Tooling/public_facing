@@ -1,0 +1,25 @@
+{
+  "package": "hardware-engineering-tables",
+  "license": "MIT",
+  "generated_at": "2026-12-18",
+  "files": [
+    {
+      "path": "oring_as568_jis_elastomers.json",
+      "sha256": "68a53b730a9bbddcf2836676b2f1866e3f618309a844ddc9002ea40073143202",
+      "bytes": 14039,
+      "description": "47 AS568/JIS O-ring dash sizes and 8 elastomer compatibility profiles"
+    },
+    {
+      "path": "fcc_cispr_limits_v1.json",
+      "sha256": "4abd166227fcb58ef09f547e8ec33879ff5e1466fc50c31f5a9b72de91b85d42",
+      "bytes": 11738,
+      "description": "32 FCC Part 15 and CISPR 32 Class A/B radiated & conducted emission thresholds"
+    },
+    {
+      "path": "pcb_fab_presets.json",
+      "sha256": "85ba8c6414e7947ee15a9dc2cae4300c4b7b78f995e83de240cdca08a1778086",
+      "bytes": 8429,
+      "description": "15 prototype PCB fab pricing/DRC presets and 8 IPC-2221 trace-width constants"
+    }
+  ]
+}

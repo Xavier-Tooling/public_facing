@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "dataset_id": "cloud_egress_storage_tariffs",
+    "version_semver": "2026.12.1",
+    "source": "Public list pricing pages of AWS, GCP, Azure, Cloudflare, Backblaze, Wasabi, Hetzner, DigitalOcean, OCI, Neon, MotherDuck, ClickHouse, Snowflake",
+    "source_url": "https://aws.amazon.com/s3/pricing/",
+    "license": "Publicly posted commercial tariff schedules (factual rate extraction)",
+    "effective_date": "2026-12-01",
+    "expires_after": "2027-03-01",
+    "data_classification": "PUBLIC",
+    "notes": "All rates stored as exact decimal strings in USD. Egress reflects public internet egress (non-peered)."
+  },
+  "records": [
+    {
+      "id": "aws-s3-standard",
+      "provider": "AWS",
+      "service_tier": "S3 Standard (us-east-1, first 50 TB)",
+      "storage_usd_per_gb_mo": "0.0230",
+      "egress_internet_usd_per_gb": "0.0900",
+      "free_egress_gb_mo": 100,
+      "class_a_ops_usd_per_million": "5.00",
+      "class_b_ops_usd_per_million": "0.40",
+      "min_storage_days": 0
+    },
+    {
+      "id": "aws-s3-ia",
+      "provider": "AWS",
+      "service_tier": "S3 Standard-IA (us-east-1)",
+      "storage_usd_per_gb_mo": "0.0125",
+      "egress_internet_usd_per_gb": "0.0900",
+      "free_egress_gb_mo": 100,
+      "class_a_ops_usd_per_million": "10.00",
+      "class_b_ops_usd_per_million": "1.00",
+      "min_storage_days": 30
+    },
+    {
+      "id": "aws-s3-glacier-ir",
+      "provider": "AWS",
+      "service_tier": "S3 Glacier Instant Retrieval",
+      "storage_usd_per_gb_mo": "0.0040",
+      "egress_internet_usd_per_gb": "0.0900",
+      "free_egress_gb_mo": 100,
+      "class_a_ops_usd_per_million": "20.00",
+      "class_b_ops_usd_per_million": "10.00",
+      "min_storage_days": 90
+    },
+    {
+      "id": "aws-ec2-egress",
+      "provider": "AWS",
+      "service_tier": "EC2 Internet Egress (us-east-1, 0-10 TB)",
+      "storage_usd_per_gb_mo": "0.0800",
+      "egress_internet_usd_per_gb": "0.0900",
+      "free_egress_gb_mo": 100,
+      "class_a_ops_usd_per_million": "0.00",
+      "class_b_ops_usd_per_million": "0.00",
+      "min_storage_days": 0
+    },
+    {
+      "id": "aws-cloudfront-na-eu",
+      "provider": "AWS",
+      "service_tier": "CloudFront CDN (NA/EU, first 10 TB)",
+      "storage_usd_per_gb_mo": "0.0000",
+      "egress_internet_usd_per_gb": "0.0850",
+      "free_egress_gb_mo": 1000,
+      "class_a_ops_usd_per_million": "1.00",
+      "class_b_ops_usd_per_million": "0.75",
+      "min_storage_days": 0
+    },
+    {
+      "id": "gcp-gcs-standard",
+      "provider": "GCP",
+      "service_tier": "Cloud Storage Standard (us-central1)",
+      "storage_usd_per_gb_mo": "0.0200",
+      "egress_internet_usd_per_gb": "0.1200",
+      "free_egress_gb_mo": 100,
+      "class_a_ops_usd_per_million": "5.00",
+      "class_b_ops_usd_per_million": "0.40",
+      "min_storage_days": 0
+    },
+    {
+      "id": "gcp-gcs-nearline",
+      "provider": "GCP",
+      "service_tier": "Cloud Storage Nearline (us-central1)",
+      "storage_usd_per_gb_mo": "0.0100",
+      "egress_internet_usd_per_gb": "0.1200",
+      "free_egress_gb_mo": 100,
+      "class_a_ops_usd_per_million": "10.00",
+      "class_b_ops_usd_per_million": "1.00",
+      "min_storage_days": 30
+    },
+    {
+      "id": "gcp-gcs-standard-tier-egress",
+      "provider": "GCP",
+      "service_tier": "GCP Standard Network Tier Egress (NA)",
+      "storage_usd_per_gb_mo": "0.0200",
+      "egress_internet_usd_per_gb": "0.0850",
+      "free_egress_gb_mo": 200,
+      "class_a_ops_usd_per_million": "5.00",
+      "class_b_ops_usd_per_million": "0.40",
+      "min_storage_days": 0
+    },
+    {
+      "id": "azure-blob-hot-lrs",
+      "provider": "Azure",
+      "service_tier": "Blob Storage Hot LRS (East US)",
+      "storage_usd_per_gb_mo": "0.0184",
+      "egress_internet_usd_per_gb": "0.0870",
+      "free_egress_gb_mo": 100,
+      "class_a_ops_usd_per_million": "6.50",
+      "class_b_ops_usd_per_million": "0.50",
+      "min_storage_days": 0
+    },
+    {
+      "id": "azure-blob-cool-lrs",
+      "provider": "Azure",
+      "service_tier": "Blob Storage Cool LRS (East US)",
+      "storage_usd_per_gb_mo": "0.0100",
+      "egress_internet_usd_per_gb": "0.0870",
+      "free_egress_gb_mo": 100,
+      "class_a_ops_usd_per_million": "10.00",
+      "class_b_ops_usd_per_million": "1.00",
+      "min_storage_days": 30
+    },
+    {
+      "id": "cloudflare-r2-standard",
+      "provider": "Cloudflare",
+      "service_tier": "R2 Standard Object Storage",
+      "storage_usd_per_gb_mo": "0.0150",
+      "egress_internet_usd_per_gb": "0.0000",
+      "free_egress_gb_mo": 999999999,
+      "class_a_ops_usd_per_million": "4.50",
+      "class_b_ops_usd_per_million": "0.36",
+      "min_storage_days": 0
+    },
+    {
+      "id": "cloudflare-r2-ia",
+      "provider": "Cloudflare",
+      "service_tier": "R2 Infrequent Access",
+      "storage_usd_per_gb_mo": "0.0100",
+      "egress_internet_usd_per_gb": "0.0000",
+      "free_egress_gb_mo": 999999999,
+      "class_a_ops_usd_per_million": "9.00",
+      "class_b_ops_usd_per_million": "0.90",
+      "min_storage_days": 30
+    },
+    {
+      "id": "backblaze-b2",
+      "provider": "Backblaze",
+      "service_tier": "B2 Cloud Storage (3x stored free egress)",
+      "storage_usd_per_gb_mo": "0.0060",
+      "egress_internet_usd_per_gb": "0.0100",
+      "free_egress_gb_mo": 3000,
+      "class_a_ops_usd_per_million": "0.00",
+      "class_b_ops_usd_per_million": "0.40",
+      "min_storage_days": 0
+    },
+    {
+      "id": "wasabi-hot",
+      "provider": "Wasabi",
+      "service_tier": "Hot Cloud Storage (1 TB min, 90d min)",
+      "storage_usd_per_gb_mo": "0.00699",
+      "egress_internet_usd_per_gb": "0.0000",
+      "free_egress_gb_mo": 1000,
+      "class_a_ops_usd_per_million": "0.00",
+      "class_b_ops_usd_per_million": "0.00",
+      "min_storage_days": 90
+    },
+    {
+      "id": "hetzner-object-storage",
+      "provider": "Hetzner",
+      "service_tier": "Object Storage (Base 1 TB + overage)",
+      "storage_usd_per_gb_mo": "0.0055",
+      "egress_internet_usd_per_gb": "0.0012",
+      "free_egress_gb_mo": 1000,
+      "class_a_ops_usd_per_million": "0.00",
+      "class_b_ops_usd_per_million": "0.00",
+      "min_storage_days": 0
+    },
+    {
+      "id": "hetzner-cloud-egress-eu",
+      "provider": "Hetzner",
+      "service_tier": "Cloud VPS Egress (EU, 20 TB incl.)",
+      "storage_usd_per_gb_mo": "0.0520",
+      "egress_internet_usd_per_gb": "0.0011",
+      "free_egress_gb_mo": 20000,
+      "class_a_ops_usd_per_million": "0.00",
+      "class_b_ops_usd_per_million": "0.00",
+      "min_storage_days": 0
+    },
+    {
+      "id": "digitalocean-spaces",
+      "provider": "DigitalOcean",
+      "service_tier": "Spaces Object Storage (250 GB + 1 TB base)",
+      "storage_usd_per_gb_mo": "0.0200",
+      "egress_internet_usd_per_gb": "0.0100",
+      "free_egress_gb_mo": 1000,
+      "class_a_ops_usd_per_million": "0.00",
+      "class_b_ops_usd_per_million": "0.00",
+      "min_storage_days": 0
+    },
+    {
+      "id": "oci-object-standard",
+      "provider": "Oracle Cloud",
+      "service_tier": "OCI Object Storage Standard",
+      "storage_usd_per_gb_mo": "0.0255",
+      "egress_internet_usd_per_gb": "0.0085",
+      "free_egress_gb_mo": 10000,
+      "class_a_ops_usd_per_million": "3.40",
+      "class_b_ops_usd_per_million": "3.40",
+      "min_storage_days": 0
+    },
+    {
+      "id": "akamai-linode-obj",
+      "provider": "Akamai Linode",
+      "service_tier": "Object Storage",
+      "storage_usd_per_gb_mo": "0.0200",
+      "egress_internet_usd_per_gb": "0.0050",
+      "free_egress_gb_mo": 1000,
+      "class_a_ops_usd_per_million": "0.00",
+      "class_b_ops_usd_per_million": "0.00",
+      "min_storage_days": 0
+    },
+    {
+      "id": "tigris-standard",
+      "provider": "Tigris",
+      "service_tier": "Globally Distributed Object Storage",
+      "storage_usd_per_gb_mo": "0.0200",
+      "egress_internet_usd_per_gb": "0.0000",
+      "free_egress_gb_mo": 999999999,
+      "class_a_ops_usd_per_million": "5.00",
+      "class_b_ops_usd_per_million": "0.50",
+      "min_storage_days": 0
+    },
+    {
+      "id": "neon-postgres-scale",
+      "provider": "Neon",
+      "service_tier": "Serverless Postgres Storage (Scale)",
+      "storage_usd_per_gb_mo": "0.3500",
+      "egress_internet_usd_per_gb": "0.0900",
+      "free_egress_gb_mo": 100,
+      "class_a_ops_usd_per_million": "0.00",
+      "class_b_ops_usd_per_million": "0.00",
+      "min_storage_days": 0
+    },
+    {
+      "id": "motherduck-managed",
+      "provider": "MotherDuck",
+      "service_tier": "Managed DuckDB Storage",
+      "storage_usd_per_gb_mo": "0.1000",
+      "egress_internet_usd_per_gb": "0.0000",
+      "free_egress_gb_mo": 999999999,
+      "class_a_ops_usd_per_million": "0.00",
+      "class_b_ops_usd_per_million": "0.00",
+      "min_storage_days": 0
+    },
+    {
+      "id": "clickhouse-cloud-storage",
+      "provider": "ClickHouse Cloud",
+      "service_tier": "Compressed Object Storage (AWS us-east-1)",
+      "storage_usd_per_gb_mo": "0.0253",
+      "egress_internet_usd_per_gb": "0.1150",
+      "free_egress_gb_mo": 0,
+      "class_a_ops_usd_per_million": "0.00",
+      "class_b_ops_usd_per_million": "0.00",
+      "min_storage_days": 0
+    },
+    {
+      "id": "snowflake-ondemand",
+      "provider": "Snowflake",
+      "service_tier": "On-Demand Compressed Storage (AWS us-east-1)",
+      "storage_usd_per_gb_mo": "0.0230",
+      "egress_internet_usd_per_gb": "0.0900",
+      "free_egress_gb_mo": 0,
+      "class_a_ops_usd_per_million": "0.00",
+      "class_b_ops_usd_per_million": "0.00",
+      "min_storage_days": 0
+    }
+  ]
+}

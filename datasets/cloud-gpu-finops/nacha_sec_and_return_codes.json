@@ -1,0 +1,474 @@
+{
+  "metadata": {
+    "dataset_id": "nacha_sec_and_return_codes",
+    "version_semver": "2026.12.1",
+    "source": "NACHA Operating Rules & Guidelines (Standard Entry Class & ACH Return Reason Codes) / Federal Reserve Financial Services ACH Reference",
+    "source_url": "https://www.frbservices.org/resources/financial-services/ach/reference-guide",
+    "license": "Public banking standard code reference",
+    "effective_date": "2026-01-01",
+    "expires_after": "2027-12-31",
+    "data_classification": "PUBLIC",
+    "notes": "Standard NACHA SEC codes and Return Reason Codes R01-R85 for 94-byte ACH file auditing."
+  },
+  "records": [
+    {
+      "code_type": "SEC",
+      "code": "PPD",
+      "name": "Prearranged Payment and Deposit",
+      "category": "Consumer",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": true,
+      "description": "Consumer debit or credit entries based on standing or single-entry written authorization (payroll, utility autopay)."
+    },
+    {
+      "code_type": "SEC",
+      "code": "CCD",
+      "name": "Corporate Credit or Debit",
+      "category": "Corporate",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": true,
+      "description": "Business-to-business funds transfer or consolidation with optional single addenda record."
+    },
+    {
+      "code_type": "SEC",
+      "code": "WEB",
+      "name": "Internet-Initiated/Mobile Entry",
+      "category": "Consumer",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": true,
+      "description": "Consumer debit or credit authorized via the internet or mobile device; requires fraudulent transaction detection."
+    },
+    {
+      "code_type": "SEC",
+      "code": "TEL",
+      "name": "Telephone-Initiated Entry",
+      "category": "Consumer",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": true,
+      "description": "Single or recurring consumer debit authorized orally via telephone with recording or written notice."
+    },
+    {
+      "code_type": "SEC",
+      "code": "IAT",
+      "name": "International ACH Transaction",
+      "category": "Cross-Border",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": true,
+      "description": "Cross-border payment with mandatory 7+ addenda records for OFAC/FinCEN Travel Rule screening."
+    },
+    {
+      "code_type": "SEC",
+      "code": "CTX",
+      "name": "Corporate Trade Exchange",
+      "category": "Corporate",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": true,
+      "description": "B2B payment supporting up to 9,999 ANSI ASC X12 EDI addenda records for remittance detail."
+    },
+    {
+      "code_type": "SEC",
+      "code": "ARC",
+      "name": "Accounts Receivable Entry",
+      "category": "Check Conversion",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": false,
+      "description": "Single-entry consumer debit converting a mailed check received at a lockbox into an ACH debit."
+    },
+    {
+      "code_type": "SEC",
+      "code": "BOC",
+      "name": "Back Office Conversion",
+      "category": "Check Conversion",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": false,
+      "description": "Single-entry debit converting a check accepted at point-of-purchase during back-office processing."
+    },
+    {
+      "code_type": "SEC",
+      "code": "POP",
+      "name": "Point-of-Purchase Entry",
+      "category": "Check Conversion",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": false,
+      "description": "In-person check converted to ACH debit at register and voided check returned to customer."
+    },
+    {
+      "code_type": "SEC",
+      "code": "RCK",
+      "name": "Re-presented Check Entry",
+      "category": "Check Conversion",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": true,
+      "description": "Electronic re-presentment of a paper check previously returned for insufficient or uncollected funds."
+    },
+    {
+      "code_type": "SEC",
+      "code": "CIE",
+      "name": "Customer Initiated Entry",
+      "category": "Consumer",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Consumer-initiated credit entry (e.g., online bank bill-pay) pushed to a biller."
+    },
+    {
+      "code_type": "SEC",
+      "code": "XCK",
+      "name": "Destroyed Check Entry",
+      "category": "Check Conversion",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": false,
+      "description": "Debit entry used by a collecting bank when eligible paper checks are destroyed in transit."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R01",
+      "name": "Insufficient Funds",
+      "category": "NSF / Funds",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": true,
+      "description": "Available balance is insufficient to cover the dollar value of the debit entry (max 2 reinitiations within 180 days)."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R02",
+      "name": "Account Closed",
+      "category": "Account Status",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Previously active account has been closed by the customer or RDFI."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R03",
+      "name": "No Account / Unable to Locate Account",
+      "category": "Account Status",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Account number structure is valid, but does not correspond to an active account or name mismatch."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R04",
+      "name": "Invalid Account Number Structure",
+      "category": "Formatting",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Account number fails check-digit validation or contains invalid characters/length."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R05",
+      "name": "Unauthorized Debit to Consumer Account Using Corporate SEC",
+      "category": "Unauthorized",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": false,
+      "description": "CCD or CTX debit posted to a consumer account without authorization."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R06",
+      "name": "Returned per ODFI's Request",
+      "category": "Administrative",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "ODFI requested RDFI to return an erroneous entry."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R07",
+      "name": "Authorization Revoked by Customer",
+      "category": "Unauthorized",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": false,
+      "description": "Consumer previously authorized recurring debit but subsequently revoked authorization (WSUD required)."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R08",
+      "name": "Payment Stopped",
+      "category": "Stop Payment",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Receiver placed a stop-payment order on a single or recurring debit entry."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R09",
+      "name": "Uncollected Funds",
+      "category": "NSF / Funds",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": true,
+      "description": "Ledger balance covers debit, but collected/available balance is insufficient (max 2 reinitiations within 180 days)."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R10",
+      "name": "Customer Advises Originator Is Not Known / Not Authorized",
+      "category": "Unauthorized",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": false,
+      "description": "Consumer asserts no relationship or authorization with Originator (requires Written Statement of Unauthorized Debit)."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R11",
+      "name": "Customer Advises Entry Not in Accordance with Terms",
+      "category": "Error / Dispute",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": true,
+      "description": "Authorized relationship exists, but amount or debit date violates terms of authorization."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R12",
+      "name": "Account Sold to Another DFI",
+      "category": "Account Status",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "RDFI no longer holds the account because the branch/portfolio was sold."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R13",
+      "name": "Invalid ACH Routing Number",
+      "category": "Routing",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Routing number is not a valid ACH participant or fails ABA modulus-10 checksum."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R14",
+      "name": "Representative Payee Deceased or Unable to Continue",
+      "category": "Deceased",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Representative payee authorized to accept benefit entries is deceased or incapacitated."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R15",
+      "name": "Beneficiary or Account Holder Deceased",
+      "category": "Deceased",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Deceased account holder or benefit beneficiary."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R16",
+      "name": "Account Frozen / Entry Returned per OFAC Instruction",
+      "category": "Compliance / Legal",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Access to account restricted by legal levy, court order, or OFAC sanctions."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R17",
+      "name": "File Record Edit Criteria",
+      "category": "Formatting / Fraud",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Field cannot be processed by RDFI or returned due to questionable/fraudulent entry."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R20",
+      "name": "Non-Transaction Account",
+      "category": "Account Status",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Account does not permit ACH debits/credits (e.g., restricted savings, CD, or loan account)."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R21",
+      "name": "Invalid Company Identification",
+      "category": "Formatting",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Company Identification field in Batch Header is invalid for CIE/originator."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R22",
+      "name": "Invalid Individual ID Number",
+      "category": "Formatting",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Individual ID check digit failed in CIE/MTE entry."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R23",
+      "name": "Credit Entry Refused by Receiver",
+      "category": "Refused",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Receiver declined to accept an incoming credit entry (e.g., disputed payoff amount)."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R24",
+      "name": "Duplicate Entry",
+      "category": "Duplicate",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "RDFI received an identical trace number, amount, and account entry."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R29",
+      "name": "Corporate Customer Advises Not Authorized",
+      "category": "Unauthorized",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Corporate receiver notifies RDFI that a CCD/CTX debit was not authorized (strict 2-banking-day window)."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R31",
+      "name": "Permissible Return Entry (CCD and CTX only)",
+      "category": "Administrative",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": false,
+      "description": "ODFI explicitly agreed to accept a late corporate return."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R33",
+      "name": "Return of XCK Entry",
+      "category": "Check Conversion",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": false,
+      "description": "RDFI returns a Destroyed Check Entry at its discretion."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R37",
+      "name": "Source Document Presented for Payment",
+      "category": "Check Conversion",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": false,
+      "description": "Original paper check from ARC/BOC/POP was also presented for payment."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R38",
+      "name": "Stop Payment on Source Document",
+      "category": "Check Conversion",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": false,
+      "description": "Stop payment placed on source check prior to ARC/BOC conversion."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R39",
+      "name": "Improper Source Document / Source Document Presented",
+      "category": "Check Conversion",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": false,
+      "description": "Ineligible source check converted to ARC/BOC/POP."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R50",
+      "name": "State Law Affecting RCK Acceptance",
+      "category": "Check Conversion",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": false,
+      "description": "RDFI located in state prohibiting RCK or requiring return of physical item."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R51",
+      "name": "Item Related to RCK Entry Is Ineligible",
+      "category": "Check Conversion",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": false,
+      "description": "RCK entry fails eligibility rules (e.g., over $2,500 or >180 days old)."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R52",
+      "name": "Stop Payment on Item Related to RCK Entry",
+      "category": "Check Conversion",
+      "return_timeframe_days": 60,
+      "reinitiation_allowed": false,
+      "description": "Receiver placed a stop payment on the underlying check."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R61",
+      "name": "Misrouted Return",
+      "category": "Dishonored",
+      "return_timeframe_days": 5,
+      "reinitiation_allowed": false,
+      "description": "Dishonored return: RDFI sent return to wrong ODFI."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R67",
+      "name": "Duplicate Return",
+      "category": "Dishonored",
+      "return_timeframe_days": 5,
+      "reinitiation_allowed": false,
+      "description": "Dishonored return: ODFI received more than one return for the same entry."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R68",
+      "name": "Untimely Return",
+      "category": "Dishonored",
+      "return_timeframe_days": 5,
+      "reinitiation_allowed": false,
+      "description": "Dishonored return: RDFI returned entry outside NACHA timeframe."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R80",
+      "name": "IAT Entry Coding Error",
+      "category": "Cross-Border IAT",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Mandatory IAT addenda fields missing or malformed."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R81",
+      "name": "Non-Participant in IAT Program",
+      "category": "Cross-Border IAT",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Gateway/DFI does not support IAT entries."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R82",
+      "name": "Invalid Foreign Receiving DFI Identification",
+      "category": "Cross-Border IAT",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Foreign RDFI BIC/routing identifier invalid."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R84",
+      "name": "Entry Not Processed by Gateway",
+      "category": "Cross-Border IAT",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Cross-border gateway rejected entry due to foreign compliance/processing rules."
+    },
+    {
+      "code_type": "RETURN",
+      "code": "R85",
+      "name": "Incorrectly Coded Outbound International Payment",
+      "category": "Cross-Border IAT",
+      "return_timeframe_days": 2,
+      "reinitiation_allowed": false,
+      "description": "Outbound cross-border payment coded as domestic SEC instead of IAT."
+    }
+  ]
+}

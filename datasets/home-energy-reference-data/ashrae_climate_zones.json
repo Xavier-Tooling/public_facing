@@ -1,0 +1,74 @@
+[
+  {
+    "zip3": "532",
+    "climate_zone": "5A",
+    "winter_design_99_f": -4,
+    "summer_design_1_f": 89,
+    "summer_rh_pct": 66,
+    "irc_r702_min_ext_r_ratio": 0.2
+  },
+  {
+    "zip3": "558",
+    "climate_zone": "7",
+    "winter_design_99_f": -16,
+    "summer_design_1_f": 85,
+    "summer_rh_pct": 68,
+    "irc_r702_min_ext_r_ratio": 0.41
+  },
+  {
+    "zip3": "554",
+    "climate_zone": "6A",
+    "winter_design_99_f": -11,
+    "summer_design_1_f": 88,
+    "summer_rh_pct": 67,
+    "irc_r702_min_ext_r_ratio": 0.35
+  },
+  {
+    "zip3": "021",
+    "climate_zone": "5A",
+    "winter_design_99_f": 7,
+    "summer_design_1_f": 89,
+    "summer_rh_pct": 65,
+    "irc_r702_min_ext_r_ratio": 0.2
+  },
+  {
+    "zip3": "331",
+    "climate_zone": "1A",
+    "winter_design_99_f": 48,
+    "summer_design_1_f": 91,
+    "summer_rh_pct": 78,
+    "irc_r702_min_ext_r_ratio": 0.0
+  },
+  {
+    "zip3": "770",
+    "climate_zone": "2A",
+    "winter_design_99_f": 32,
+    "summer_design_1_f": 95,
+    "summer_rh_pct": 74,
+    "irc_r702_min_ext_r_ratio": 0.0
+  },
+  {
+    "zip3": "850",
+    "climate_zone": "2B",
+    "winter_design_99_f": 37,
+    "summer_design_1_f": 108,
+    "summer_rh_pct": 25,
+    "irc_r702_min_ext_r_ratio": 0.0
+  },
+  {
+    "zip3": "940",
+    "climate_zone": "3C",
+    "winter_design_99_f": 39,
+    "summer_design_1_f": 81,
+    "summer_rh_pct": 55,
+    "irc_r702_min_ext_r_ratio": 0.0
+  },
+  {
+    "zip3": "981",
+    "climate_zone": "4C",
+    "winter_design_99_f": 26,
+    "summer_design_1_f": 83,
+    "summer_rh_pct": 58,
+    "irc_r702_min_ext_r_ratio": 0.0
+  }
+]

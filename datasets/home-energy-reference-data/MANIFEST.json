@@ -1,0 +1,37 @@
+{
+  "package": "home-energy-reference-data",
+  "license": "MIT",
+  "generated_at": "2026-12-18",
+  "files": [
+    {
+      "path": "dsire_ira_rebates_50state.json",
+      "sha256": "e1bf99f2b54cb2beb3b9ecba6a05b82c264caeac31dd821e276dcae9c6997044",
+      "bytes": 18229,
+      "description": "51 US state and DC DSIRE/IRA HEEHRA and state electrification rebate rules"
+    },
+    {
+      "path": "ashrae_climate_zones.json",
+      "sha256": "89d3f5fdf43610659087639daa8b7d671e8b0ea585bb46bf8619e55ba1da4619",
+      "bytes": 1572,
+      "description": "ASHRAE climate zone 99% winter / 1% summer design temps and IRC R702 ratios"
+    },
+    {
+      "path": "doe_ccms_heat_pumps_v1.json",
+      "sha256": "efe10b7336c6811751187279b1aca93c8649a9c0c4259216a62db21fe2436c94",
+      "bytes": 2000,
+      "description": "DOE CCMS cold-climate heat pump SEER2/HSPF2 and COP performance curves (47F/17F/5F)"
+    },
+    {
+      "path": "eia_openei_tariffs.json",
+      "sha256": "12f2a9349c8451305359e4afd621a10d35dd3637aa2c259c1c91074d6fbf2496",
+      "bytes": 4488,
+      "description": "EIA/OpenEI residential time-of-use utility tariff schedules"
+    },
+    {
+      "path": "ev_vehicle_dimensions.json",
+      "sha256": "2b206abea4257cfb4ec972b2ed1d8ee6d7a11cfe3f58eadf9a2fccfcd682b2d8",
+      "bytes": 2767,
+      "description": "EV body width, mirror span, door-swing clearance, and charge-port geometry"
+    }
+  ]
+}
