@@ -1,0 +1,153 @@
+{
+  "metadata": {
+    "dataset_id": "abyc_e11_ampacity_v1",
+    "version_semver": "1.0.0",
+    "source": "ABYC E-11 AC and DC Electrical Systems on Boats (105C Marine Conductor Ampacity & Voltage Drop Constants)",
+    "source_url": "https://abycinc.org/",
+    "license": "Public marine electrical engineering reference constants",
+    "effective_date": "2026-01-01",
+    "expires_after": "2027-12-31",
+    "data_classification": "PUBLIC"
+  },
+  "voltage_drop_constants": {
+    "k_copper_20c_ohm_cmil_ft": 10.75,
+    "k_copper_75c_ohm_cmil_ft": 12.9,
+    "critical_circuit_max_drop_pct": 3.0,
+    "non_critical_circuit_max_drop_pct": 10.0,
+    "engine_space_ambient_c": 50,
+    "engine_space_derate_factor_105c": 0.85,
+    "bundling_derate_3_conductors": 0.7,
+    "bundling_derate_4_to_6_conductors": 0.6,
+    "bundling_derate_7_to_24_conductors": 0.5
+  },
+  "records": [
+    {
+      "awg": "18",
+      "cmil": 1620,
+      "area_mm2": 0.82,
+      "ohm_per_1000ft_20c": 6.385,
+      "ampacity_105c_non_engine_a": 20,
+      "ampacity_105c_engine_a": 17.0
+    },
+    {
+      "awg": "16",
+      "cmil": 2580,
+      "area_mm2": 1.31,
+      "ohm_per_1000ft_20c": 4.016,
+      "ampacity_105c_non_engine_a": 25,
+      "ampacity_105c_engine_a": 21.3
+    },
+    {
+      "awg": "14",
+      "cmil": 4110,
+      "area_mm2": 2.08,
+      "ohm_per_1000ft_20c": 2.525,
+      "ampacity_105c_non_engine_a": 35,
+      "ampacity_105c_engine_a": 29.8
+    },
+    {
+      "awg": "12",
+      "cmil": 6530,
+      "area_mm2": 3.31,
+      "ohm_per_1000ft_20c": 1.588,
+      "ampacity_105c_non_engine_a": 45,
+      "ampacity_105c_engine_a": 38.3
+    },
+    {
+      "awg": "10",
+      "cmil": 10380,
+      "area_mm2": 5.26,
+      "ohm_per_1000ft_20c": 0.9989,
+      "ampacity_105c_non_engine_a": 60,
+      "ampacity_105c_engine_a": 51.0
+    },
+    {
+      "awg": "8",
+      "cmil": 16510,
+      "area_mm2": 8.37,
+      "ohm_per_1000ft_20c": 0.6282,
+      "ampacity_105c_non_engine_a": 80,
+      "ampacity_105c_engine_a": 68.0
+    },
+    {
+      "awg": "6",
+      "cmil": 26240,
+      "area_mm2": 13.3,
+      "ohm_per_1000ft_20c": 0.3951,
+      "ampacity_105c_non_engine_a": 120,
+      "ampacity_105c_engine_a": 102.0
+    },
+    {
+      "awg": "4",
+      "cmil": 41740,
+      "area_mm2": 21.15,
+      "ohm_per_1000ft_20c": 0.2485,
+      "ampacity_105c_non_engine_a": 160,
+      "ampacity_105c_engine_a": 136.0
+    },
+    {
+      "awg": "2",
+      "cmil": 66360,
+      "area_mm2": 33.62,
+      "ohm_per_1000ft_20c": 0.1563,
+      "ampacity_105c_non_engine_a": 210,
+      "ampacity_105c_engine_a": 178.5
+    },
+    {
+      "awg": "1",
+      "cmil": 83690,
+      "area_mm2": 42.41,
+      "ohm_per_1000ft_20c": 0.1239,
+      "ampacity_105c_non_engine_a": 245,
+      "ampacity_105c_engine_a": 208.3
+    },
+    {
+      "awg": "1/0",
+      "cmil": 105600,
+      "area_mm2": 53.49,
+      "ohm_per_1000ft_20c": 0.0983,
+      "ampacity_105c_non_engine_a": 285,
+      "ampacity_105c_engine_a": 242.3
+    },
+    {
+      "awg": "2/0",
+      "cmil": 133100,
+      "area_mm2": 67.43,
+      "ohm_per_1000ft_20c": 0.0779,
+      "ampacity_105c_non_engine_a": 330,
+      "ampacity_105c_engine_a": 280.5
+    },
+    {
+      "awg": "3/0",
+      "cmil": 167800,
+      "area_mm2": 85.01,
+      "ohm_per_1000ft_20c": 0.0618,
+      "ampacity_105c_non_engine_a": 385,
+      "ampacity_105c_engine_a": 327.3
+    },
+    {
+      "awg": "4/0",
+      "cmil": 211600,
+      "area_mm2": 107.22,
+      "ohm_per_1000ft_20c": 0.049,
+      "ampacity_105c_non_engine_a": 445,
+      "ampacity_105c_engine_a": 378.3
+    },
+    {
+      "awg": "250 kcmil",
+      "cmil": 250000,
+      "area_mm2": 126.68,
+      "ohm_per_1000ft_20c": 0.0415,
+      "ampacity_105c_non_engine_a": 495,
+      "ampacity_105c_engine_a": 420.8
+    },
+    {
+      "awg": "300 kcmil",
+      "cmil": 300000,
+      "area_mm2": 152.01,
+      "ohm_per_1000ft_20c": 0.0346,
+      "ampacity_105c_non_engine_a": 555,
+      "ampacity_105c_engine_a": 471.8
+    }
+  ]
+}

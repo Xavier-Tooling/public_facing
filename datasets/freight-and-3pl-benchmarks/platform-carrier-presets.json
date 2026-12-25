@@ -1,0 +1,979 @@
+{
+  "version": "2026.1",
+  "tools": {
+    "fba-wfs-inbound-placement-check": {
+      "heading": "Product Box & Inbound Archetype Lookup",
+      "placeholder": "Filter box archetypes (e.g., Apparel, Electronics, Oversize)...",
+      "scopeLabel": "US FBA / WFS 2026 Tariffs",
+      "scopeCaveat": "US carrier/marketplace fee schedules (2026 published US Amazon FBA & Walmart WFS tariffs) — selling outside the US or on negotiated freight rates? Expand Advanced / Manual Override below.",
+      "options": [
+        {
+          "id": "fba-small-standard-apparel",
+          "group": "Standard Parcel Tiers",
+          "label": "Small Standard Apparel (T-Shirt / Polybag, 0.5 lb)",
+          "subtitle": "Lightweight folded apparel in polybag; low single-location placement fee",
+          "keywords": ["apparel", "shirt", "polybag", "small standard", "clothing"],
+          "patch": {
+            "size_tier": "STANDARD_SMALL",
+            "unit_weight_lb": 0.5,
+            "units_per_shipment": 3600,
+            "shipments_per_year": 12,
+            "current_strategy": "AMAZON_SINGLE_LOCATION",
+            "single_warehouse_freight_cents": 42000,
+            "partial_split_freight_cents": 68000,
+            "optimized_split_freight_cents": 105000,
+            "wfs_single_hub_freight_cents": 46000,
+            "wfs_eligible": true
+          },
+          "pills": [
+            { "label": "Size Tier", "value": "Small Standard" },
+            { "label": "Unit Weight", "value": "0.5 lb" },
+            { "label": "Shipment Size", "value": "3,600 units" },
+            { "label": "US Single Fee", "value": "$0.27/unit" }
+          ]
+        },
+        {
+          "id": "fba-standard-electronics",
+          "group": "Standard Parcel Tiers",
+          "label": "Standard Electronics (USB Hub / Accessory, 1.2 lb)",
+          "subtitle": "Retail boxed consumer electronics in Large Standard 1–2 lb bracket",
+          "keywords": ["electronics", "usb", "accessory", "gadgets", "standard large"],
+          "patch": {
+            "size_tier": "STANDARD_LARGE",
+            "unit_weight_lb": 1.2,
+            "units_per_shipment": 2000,
+            "shipments_per_year": 12,
+            "current_strategy": "AMAZON_SINGLE_LOCATION",
+            "single_warehouse_freight_cents": 58000,
+            "partial_split_freight_cents": 89000,
+            "optimized_split_freight_cents": 132000,
+            "wfs_single_hub_freight_cents": 64000,
+            "wfs_eligible": true
+          },
+          "pills": [
+            { "label": "Size Tier", "value": "Large Standard" },
+            { "label": "Unit Weight", "value": "1.2 lb" },
+            { "label": "Shipment Size", "value": "2,000 units" },
+            { "label": "US Single Fee", "value": "$0.42/unit" }
+          ]
+        },
+        {
+          "id": "fba-large-standard-home",
+          "group": "Standard Parcel Tiers",
+          "label": "Large Standard Home Goods (Glassware / Kitchen, 2.6 lb)",
+          "subtitle": "Mid-weight boxed home goods in 2–3 lb placement bracket",
+          "keywords": ["home", "kitchen", "glassware", "large standard", "decor"],
+          "patch": {
+            "size_tier": "STANDARD_LARGE",
+            "unit_weight_lb": 2.6,
+            "units_per_shipment": 1800,
+            "shipments_per_year": 10,
+            "current_strategy": "AMAZON_PARTIAL_SPLIT_2_3",
+            "single_warehouse_freight_cents": 72000,
+            "partial_split_freight_cents": 108000,
+            "optimized_split_freight_cents": 156000,
+            "wfs_single_hub_freight_cents": 78000,
+            "wfs_eligible": true
+          },
+          "pills": [
+            { "label": "Size Tier", "value": "Large Standard" },
+            { "label": "Unit Weight", "value": "2.6 lb" },
+            { "label": "Shipment Size", "value": "1,800 units" },
+            { "label": "US Single Fee", "value": "$0.48/unit" }
+          ]
+        },
+        {
+          "id": "fba-small-oversize-bulky",
+          "group": "Bulky & Oversize Tiers",
+          "label": "Small Oversize / Large Bulky (Countertop Appliance, 8.5 lb)",
+          "subtitle": "Bulky carton with steep $3.22/unit single-location placement fee",
+          "keywords": ["oversize", "bulky", "appliance", "large bulky", "heavy"],
+          "patch": {
+            "size_tier": "LARGE_BULKY",
+            "unit_weight_lb": 8.5,
+            "units_per_shipment": 600,
+            "shipments_per_year": 8,
+            "current_strategy": "AMAZON_SINGLE_LOCATION",
+            "single_warehouse_freight_cents": 115000,
+            "partial_split_freight_cents": 168000,
+            "optimized_split_freight_cents": 235000,
+            "wfs_single_hub_freight_cents": 124000,
+            "wfs_eligible": true
+          },
+          "pills": [
+            { "label": "Size Tier", "value": "Large Bulky" },
+            { "label": "Unit Weight", "value": "8.5 lb" },
+            { "label": "Shipment Size", "value": "600 units" },
+            { "label": "US Single Fee", "value": "$3.22/unit" }
+          ]
+        }
+      ]
+    },
+    "delivery-app-commission-audit": {
+      "heading": "US Delivery Marketplace Plan Preset Lookup",
+      "placeholder": "Filter delivery plans (e.g., DoorDash, Uber Eats, Grubhub, Toast)...",
+      "scopeLabel": "US Marketplace Commission Schedules",
+      "scopeCaveat": "US carrier/marketplace fee schedules (2026 published US DoorDash, Uber Eats, Grubhub & direct POS tiers) — operating outside the US or on negotiated franchise commissions? Expand Advanced / Manual Override below.",
+      "options": [
+        {
+          "id": "delivery-doordash-tiers",
+          "group": "Single-Marketplace Tier Comparison",
+          "label": "DoorDash Basic (15%) / Plus (25%) / Premier (30%)",
+          "subtitle": "Compares all three published US DoorDash Marketplace commission tiers",
+          "keywords": ["doordash", "basic", "plus", "premier", "dashpass"],
+          "patch": {
+            "food_and_packaging_cogs_bps": 3200,
+            "direct_ordering_payment_fee_bps": 290,
+            "direct_ordering_flat_courier_cents": 450,
+            "target_repeat_shift_pct": 35,
+            "channels": [
+              {
+                "platform_name": "DoorDash Basic (15%)",
+                "monthly_orders": 180,
+                "base_menu_ticket_cents": 3500,
+                "menu_markup_bps": 1000,
+                "commission_bps": 1500,
+                "promo_cofunding_per_order_cents": 75,
+                "monthly_tablet_and_marketing_fee_cents": 5000
+              },
+              {
+                "platform_name": "DoorDash Plus (25%)",
+                "monthly_orders": 320,
+                "base_menu_ticket_cents": 3500,
+                "menu_markup_bps": 1200,
+                "commission_bps": 2500,
+                "promo_cofunding_per_order_cents": 150,
+                "monthly_tablet_and_marketing_fee_cents": 12000
+              },
+              {
+                "platform_name": "DoorDash Premier (30%)",
+                "monthly_orders": 450,
+                "base_menu_ticket_cents": 3500,
+                "menu_markup_bps": 1500,
+                "commission_bps": 3000,
+                "promo_cofunding_per_order_cents": 250,
+                "monthly_tablet_and_marketing_fee_cents": 18000
+              }
+            ]
+          },
+          "pills": [
+            { "label": "Tiers", "value": "15% / 25% / 30%" },
+            { "label": "Food COGS", "value": "32.0%" },
+            { "label": "Direct Courier", "value": "$4.50 flat" }
+          ]
+        },
+        {
+          "id": "delivery-ubereats-tiers",
+          "group": "Single-Marketplace Tier Comparison",
+          "label": "Uber Eats Lite (15%) / Plus (25%) / Premium (30%)",
+          "subtitle": "Compares published US Uber Eats commission & Uber One visibility tiers",
+          "keywords": ["uber", "ubereats", "uber eats", "lite", "plus", "premium"],
+          "patch": {
+            "food_and_packaging_cogs_bps": 3300,
+            "direct_ordering_payment_fee_bps": 290,
+            "direct_ordering_flat_courier_cents": 475,
+            "target_repeat_shift_pct": 30,
+            "channels": [
+              {
+                "platform_name": "Uber Eats Lite (15%)",
+                "monthly_orders": 150,
+                "base_menu_ticket_cents": 3800,
+                "menu_markup_bps": 1000,
+                "commission_bps": 1500,
+                "promo_cofunding_per_order_cents": 50,
+                "monthly_tablet_and_marketing_fee_cents": 4000
+              },
+              {
+                "platform_name": "Uber Eats Plus (25%)",
+                "monthly_orders": 300,
+                "base_menu_ticket_cents": 3800,
+                "menu_markup_bps": 1200,
+                "commission_bps": 2500,
+                "promo_cofunding_per_order_cents": 150,
+                "monthly_tablet_and_marketing_fee_cents": 11000
+              },
+              {
+                "platform_name": "Uber Eats Premium (30%)",
+                "monthly_orders": 410,
+                "base_menu_ticket_cents": 3800,
+                "menu_markup_bps": 1500,
+                "commission_bps": 3000,
+                "promo_cofunding_per_order_cents": 225,
+                "monthly_tablet_and_marketing_fee_cents": 16000
+              }
+            ]
+          },
+          "pills": [
+            { "label": "Tiers", "value": "15% / 25% / 30%" },
+            { "label": "Food COGS", "value": "33.0%" },
+            { "label": "Avg Ticket", "value": "$38.00" }
+          ]
+        },
+        {
+          "id": "delivery-grubhub-tiers",
+          "group": "Single-Marketplace Tier Comparison",
+          "label": "Grubhub Basic (15%) / Plus (20%) / Max (25%) + Delivery",
+          "subtitle": "Published US Grubhub marketing tiers combined with 10% delivery fee",
+          "keywords": ["grubhub", "basic", "plus", "max"],
+          "patch": {
+            "food_and_packaging_cogs_bps": 3400,
+            "direct_ordering_payment_fee_bps": 290,
+            "direct_ordering_flat_courier_cents": 450,
+            "target_repeat_shift_pct": 35,
+            "channels": [
+              {
+                "platform_name": "Grubhub Basic + Delivery",
+                "monthly_orders": 160,
+                "base_menu_ticket_cents": 3400,
+                "menu_markup_bps": 1000,
+                "commission_bps": 2000,
+                "promo_cofunding_per_order_cents": 100,
+                "monthly_tablet_and_marketing_fee_cents": 4900
+              },
+              {
+                "platform_name": "Grubhub Plus + Delivery",
+                "monthly_orders": 240,
+                "base_menu_ticket_cents": 3400,
+                "menu_markup_bps": 1200,
+                "commission_bps": 2500,
+                "promo_cofunding_per_order_cents": 150,
+                "monthly_tablet_and_marketing_fee_cents": 8900
+              },
+              {
+                "platform_name": "Grubhub Max + Delivery",
+                "monthly_orders": 290,
+                "base_menu_ticket_cents": 3400,
+                "menu_markup_bps": 1500,
+                "commission_bps": 3000,
+                "promo_cofunding_per_order_cents": 200,
+                "monthly_tablet_and_marketing_fee_cents": 12000
+              }
+            ]
+          },
+          "pills": [
+            { "label": "Effective Comm.", "value": "20% / 25% / 30%" },
+            { "label": "Food COGS", "value": "34.0%" },
+            { "label": "Avg Ticket", "value": "$34.00" }
+          ]
+        },
+        {
+          "id": "delivery-direct-toast-square",
+          "group": "Direct First-Party Benchmark",
+          "label": "Direct Toast / Square Online + Dispatch vs. Marketplace",
+          "subtitle": "Benchmarks high-commission marketplace orders against Toast/Square direct",
+          "keywords": ["toast", "square", "direct", "first party", "online ordering"],
+          "patch": {
+            "food_and_packaging_cogs_bps": 3100,
+            "direct_ordering_payment_fee_bps": 299,
+            "direct_ordering_flat_courier_cents": 400,
+            "target_repeat_shift_pct": 45,
+            "channels": [
+              {
+                "platform_name": "DoorDash Premier",
+                "monthly_orders": 380,
+                "base_menu_ticket_cents": 4000,
+                "menu_markup_bps": 1500,
+                "commission_bps": 3000,
+                "promo_cofunding_per_order_cents": 200,
+                "monthly_tablet_and_marketing_fee_cents": 15000
+              },
+              {
+                "platform_name": "Direct Toast / Square Dispatch",
+                "monthly_orders": 260,
+                "base_menu_ticket_cents": 4000,
+                "menu_markup_bps": 0,
+                "commission_bps": 300,
+                "promo_cofunding_per_order_cents": 0,
+                "monthly_tablet_and_marketing_fee_cents": 7500
+              }
+            ]
+          },
+          "pills": [
+            { "label": "Direct Fee", "value": "2.99% + $4.00" },
+            { "label": "Target Shift", "value": "45%" },
+            { "label": "Avg Ticket", "value": "$40.00" }
+          ]
+        }
+      ]
+    },
+    "hubspot-contact-tiercliff-pruner": {
+      "heading": "CRM Marketing Contact Tier Preset Lookup",
+      "placeholder": "Filter CRM tiers (e.g., HubSpot Starter, Pro, Enterprise, Klaviyo)...",
+      "scopeLabel": "US/USD Published SaaS Tiers",
+      "scopeCaveat": "Published US/USD list pricing schedules (2026 HubSpot, Klaviyo & Mailchimp contact brackets) — on legacy/negotiated enterprise contracts or non-USD billing? Expand Advanced / Manual Override below.",
+      "options": [
+        {
+          "id": "crm-hubspot-starter",
+          "group": "HubSpot Marketing Hub",
+          "label": "HubSpot Marketing Hub Starter (1,000-Contact Increments)",
+          "subtitle": "Starts at 1,000 contacts ($20/mo); +$15/mo per 1,000 contacts",
+          "keywords": ["hubspot", "starter", "smb", "1000"],
+          "patch": {
+            "plan_key": "hubspot_starter",
+            "inactivity_days_threshold": 180,
+            "new_contact_grace_days": 30,
+            "ignore_email_opens_mpp": true,
+            "protect_vip_customers": true
+          },
+          "pills": [
+            { "label": "Plan", "value": "HubSpot Starter" },
+            { "label": "Cliff Step", "value": "1,000 contacts" },
+            { "label": "Inactivity", "value": "180 days" }
+          ]
+        },
+        {
+          "id": "crm-hubspot-pro",
+          "group": "HubSpot Marketing Hub",
+          "label": "HubSpot Marketing Hub Pro (5,000-Contact Cliffs)",
+          "subtitle": "Base 2,000 contacts ($890/mo); steep +$250/mo per 5,000 contacts",
+          "keywords": ["hubspot", "pro", "professional", "5000", "cliff"],
+          "patch": {
+            "plan_key": "hubspot_pro",
+            "inactivity_days_threshold": 180,
+            "new_contact_grace_days": 30,
+            "ignore_email_opens_mpp": true,
+            "protect_vip_customers": true
+          },
+          "pills": [
+            { "label": "Plan", "value": "HubSpot Pro" },
+            { "label": "Cliff Step", "value": "5,000 (+$250/mo)" },
+            { "label": "Apple MPP", "value": "Opens Ignored" }
+          ]
+        },
+        {
+          "id": "crm-hubspot-enterprise",
+          "group": "HubSpot Marketing Hub",
+          "label": "HubSpot Marketing Hub Enterprise (10,000-Contact Cliffs)",
+          "subtitle": "Base 10,000 contacts ($3,600/mo); +$100/mo per 10,000 contacts",
+          "keywords": ["hubspot", "enterprise", "10000"],
+          "patch": {
+            "plan_key": "hubspot_enterprise",
+            "inactivity_days_threshold": 120,
+            "new_contact_grace_days": 30,
+            "ignore_email_opens_mpp": true,
+            "protect_vip_customers": true
+          },
+          "pills": [
+            { "label": "Plan", "value": "HubSpot Enterprise" },
+            { "label": "Cliff Step", "value": "10,000 contacts" },
+            { "label": "Inactivity", "value": "120 days" }
+          ]
+        },
+        {
+          "id": "crm-klaviyo-email",
+          "group": "E-Commerce ESP Tiers",
+          "label": "Klaviyo Email (Active Profile Brackets)",
+          "subtitle": "Billed on active profiles; steep jumps at 5k, 10k, 15k, 25k profiles",
+          "keywords": ["klaviyo", "shopify", "ecommerce", "esp"],
+          "patch": {
+            "plan_key": "klaviyo_email",
+            "inactivity_days_threshold": 90,
+            "new_contact_grace_days": 30,
+            "ignore_email_opens_mpp": true,
+            "protect_vip_customers": true
+          },
+          "pills": [
+            { "label": "Plan", "value": "Klaviyo Email" },
+            { "label": "Inactivity", "value": "90 days" },
+            { "label": "Apple MPP", "value": "Opens Ignored" }
+          ]
+        },
+        {
+          "id": "crm-mailchimp-standard",
+          "group": "E-Commerce ESP Tiers",
+          "label": "Mailchimp Standard (Audience Contact Tiers)",
+          "subtitle": "Counts unsubscribed contacts unless archived; jumps at 2.5k / 5k / 10k",
+          "keywords": ["mailchimp", "standard", "audience"],
+          "patch": {
+            "plan_key": "mailchimp_standard",
+            "inactivity_days_threshold": 180,
+            "new_contact_grace_days": 30,
+            "ignore_email_opens_mpp": true,
+            "protect_vip_customers": true
+          },
+          "pills": [
+            { "label": "Plan", "value": "Mailchimp Standard" },
+            { "label": "Inactivity", "value": "180 days" },
+            { "label": "VIP Guard", "value": "Protected" }
+          ]
+        }
+      ]
+    },
+    "etsy-offsite-ads-fee-cliff": {
+      "heading": "Etsy Shop Revenue Tier Preset Lookup",
+      "placeholder": "Filter Etsy shop tiers (e.g., Under $10k, Mandatory, Scaling)...",
+      "scopeLabel": "US/USD Etsy Fee Schedule",
+      "scopeCaveat": "US/USD Etsy fee schedule (6.5% transaction + 3%+$0.25 Etsy Payments + $10,000 USD rolling 365-day Offsite Ads lock-in cliff) — selling in non-USD currencies or EU/UK payment rates? Expand Advanced / Manual Override below.",
+      "options": [
+        {
+          "id": "etsy-under-10k-optional-on",
+          "group": "Under $10,000 Cliff (Optional 15%)",
+          "label": "Side-Hustle Shop Under $10k (Opted In at 15% Offsite Fee)",
+          "subtitle": "$7,500 rolling 365d sales — still eligible to opt out before lifetime lock-in",
+          "keywords": ["under 10k", "optional", "15%", "opt out", "side hustle"],
+          "patch": {
+            "orders": [],
+            "manual_override": {
+              "rolling_365d_peak_gross_usd_cents": 750000,
+              "annual_order_count": 150,
+              "avg_order_value_usd_cents": 5000,
+              "offsite_ad_order_share_bps": 2200
+            },
+            "opted_in_below_cliff": true,
+            "shopify_plan": "ANNUAL_BASIC",
+            "monthly_apps_usd_cents": 1500,
+            "one_time_migration_cost_usd_cents": 35000,
+            "replacement_cac_bps": 900
+          },
+          "pills": [
+            { "label": "365d Gross", "value": "$7,500" },
+            { "label": "Offsite Fee", "value": "15% (Optional)" },
+            { "label": "AOV", "value": "$50.00" }
+          ]
+        },
+        {
+          "id": "etsy-under-10k-opted-out",
+          "group": "Under $10,000 Cliff (Optional 15%)",
+          "label": "Growing Shop Under $10k (Opted Out — $8,800 Near Cliff)",
+          "subtitle": "Opted out of Offsite Ads, but $1,200 away from permanent lifetime lock-in",
+          "keywords": ["under 10k", "opted out", "cliff", "8800"],
+          "patch": {
+            "orders": [],
+            "manual_override": {
+              "rolling_365d_peak_gross_usd_cents": 880000,
+              "annual_order_count": 160,
+              "avg_order_value_usd_cents": 5500,
+              "offsite_ad_order_share_bps": 0
+            },
+            "opted_in_below_cliff": false,
+            "shopify_plan": "ANNUAL_BASIC",
+            "monthly_apps_usd_cents": 1500,
+            "one_time_migration_cost_usd_cents": 40000,
+            "replacement_cac_bps": 850
+          },
+          "pills": [
+            { "label": "365d Gross", "value": "$8,800" },
+            { "label": "Offsite Fee", "value": "0% (Opted Out)" },
+            { "label": "Cliff Headroom", "value": "$1,200" }
+          ]
+        },
+        {
+          "id": "etsy-over-10k-mandatory",
+          "group": "Over $10,000 Cliff (Mandatory 12% Forever)",
+          "label": "Locked-In Shop Over $10k ($48k/yr, Mandatory 12% Offsite Ads)",
+          "subtitle": "Permanently locked into 12% Offsite Ads; compare against Shopify Basic",
+          "keywords": ["over 10k", "mandatory", "12%", "locked", "48k"],
+          "patch": {
+            "orders": [],
+            "manual_override": {
+              "rolling_365d_peak_gross_usd_cents": 4800000,
+              "annual_order_count": 800,
+              "avg_order_value_usd_cents": 6000,
+              "offsite_ad_order_share_bps": 2500
+            },
+            "opted_in_below_cliff": true,
+            "shopify_plan": "ANNUAL_BASIC",
+            "monthly_apps_usd_cents": 2000,
+            "one_time_migration_cost_usd_cents": 50000,
+            "replacement_cac_bps": 800
+          },
+          "pills": [
+            { "label": "365d Gross", "value": "$48,000" },
+            { "label": "Offsite Fee", "value": "12% (Mandatory)" },
+            { "label": "Ad Share", "value": "25% of orders" }
+          ]
+        },
+        {
+          "id": "etsy-scaling-120k",
+          "group": "Over $10,000 Cliff (Mandatory 12% Forever)",
+          "label": "High-Volume Brand ($120k/yr, Evaluating Shopify Grow)",
+          "subtitle": "Established handmade/craft brand weighing Etsy fees vs. Shopify Grow",
+          "keywords": ["scaling", "120k", "shopify grow", "high volume"],
+          "patch": {
+            "orders": [],
+            "manual_override": {
+              "rolling_365d_peak_gross_usd_cents": 12000000,
+              "annual_order_count": 1500,
+              "avg_order_value_usd_cents": 8000,
+              "offsite_ad_order_share_bps": 2800
+            },
+            "opted_in_below_cliff": true,
+            "shopify_plan": "ANNUAL_GROW",
+            "monthly_apps_usd_cents": 6500,
+            "one_time_migration_cost_usd_cents": 150000,
+            "replacement_cac_bps": 650
+          },
+          "pills": [
+            { "label": "365d Gross", "value": "$120,000" },
+            { "label": "Offsite Fee", "value": "12% (Mandatory)" },
+            { "label": "Compare Plan", "value": "Shopify Grow" }
+          ]
+        }
+      ]
+    },
+    "delaware-franchise-tax-check": {
+      "heading": "Startup Cap Table Archetype Lookup",
+      "placeholder": "Filter cap table presets (e.g., Pre-Seed, Seed, Series A, 10M)...",
+      "scopeLabel": "Delaware US Corporate Franchise Tax Only",
+      "scopeCaveat": "US Delaware Division of Corporations statutory franchise tax formula only (Authorized Shares vs. Assumed Par Value Capital Method, $50 Annual Report fee) — incorporated outside Delaware or an LLC? Expand Advanced / Manual Override below.",
+      "options": [
+        {
+          "id": "de-pre-seed-10m",
+          "group": "Venture-Backed C-Corp Archetypes",
+          "label": "Pre-Seed Standard (10M Authorized, 8M Issued, $450k Assets)",
+          "subtitle": "Classic Stripe Atlas / Clerky incorporation triggering ~$85k shock bill",
+          "keywords": ["pre-seed", "10m", "stripe atlas", "clerky", "founder"],
+          "patch": {
+            "authorized_shares": 10000000,
+            "issued_shares": 8000000,
+            "par_value_usd": 0.0001,
+            "total_gross_assets_cents": 45000000,
+            "is_large_corporate_filer": false
+          },
+          "pills": [
+            { "label": "Authorized", "value": "10,000,000" },
+            { "label": "Issued", "value": "8,000,000" },
+            { "label": "Gross Assets", "value": "$450,000" }
+          ]
+        },
+        {
+          "id": "de-seed-15m",
+          "group": "Venture-Backed C-Corp Archetypes",
+          "label": "Seed Stage (15M Authorized, 11.5M Issued, $2.5M Assets)",
+          "subtitle": "Post-Seed C-Corp with option pool expansion and cash on balance sheet",
+          "keywords": ["seed", "15m", "option pool", "safe"],
+          "patch": {
+            "authorized_shares": 15000000,
+            "issued_shares": 11500000,
+            "par_value_usd": 0.0001,
+            "total_gross_assets_cents": 250000000,
+            "is_large_corporate_filer": false
+          },
+          "pills": [
+            { "label": "Authorized", "value": "15,000,000" },
+            { "label": "Issued", "value": "11,500,000" },
+            { "label": "Gross Assets", "value": "$2.5M" }
+          ]
+        },
+        {
+          "id": "de-series-a-30m",
+          "group": "Venture-Backed C-Corp Archetypes",
+          "label": "Series A (30M Authorized, 22M Issued, $12M Assets)",
+          "subtitle": "Priced Series A round with Preferred + Common shares; hits $200k max shock bill",
+          "keywords": ["series a", "30m", "preferred", "priced round"],
+          "patch": {
+            "authorized_shares": 30000000,
+            "issued_shares": 22000000,
+            "par_value_usd": 0.0001,
+            "total_gross_assets_cents": 1200000000,
+            "is_large_corporate_filer": false
+          },
+          "pills": [
+            { "label": "Authorized", "value": "30,000,000" },
+            { "label": "Issued", "value": "22,000,000" },
+            { "label": "Gross Assets", "value": "$12.0M" }
+          ]
+        },
+        {
+          "id": "de-bootstrapped-small",
+          "group": "Small / Bootstrapped C-Corp",
+          "label": "Bootstrapped Small C-Corp (5,000 Authorized Shares)",
+          "subtitle": "Low authorized share count qualifying for $175 minimum Authorized Shares tax",
+          "keywords": ["bootstrapped", "5000", "minimum", "small"],
+          "patch": {
+            "authorized_shares": 5000,
+            "issued_shares": 5000,
+            "par_value_usd": 0.01,
+            "total_gross_assets_cents": 15000000,
+            "is_large_corporate_filer": false
+          },
+          "pills": [
+            { "label": "Authorized", "value": "5,000" },
+            { "label": "Issued", "value": "5,000" },
+            { "label": "Gross Assets", "value": "$150,000" }
+          ]
+        }
+      ]
+    },
+    "3-pl-warehouse-pick-pack-storage": {
+      "heading": "US 3PL Fulfillment Rate-Card Preset Lookup",
+      "placeholder": "Filter 3PL profiles (e.g., ShipBob, Boutique DTC, Cold-Chain)...",
+      "scopeLabel": "US 3PL Rate Benchmarks",
+      "scopeCaveat": "US 3PL rate-card benchmarks (2026 published US DTC fulfillment averages) — using a non-US warehouse or custom negotiated SLA? Expand Advanced / Manual Override below to enter your exact contract rates.",
+      "options": [
+        {
+          "id": "3pl-boutique-dtc",
+          "group": "DTC E-Commerce 3PLs",
+          "label": "Boutique DTC 3PL ($2.25 First Pick / $16 Bin)",
+          "subtitle": "Regional single-warehouse 3PL with lower storage & flexible carton picks",
+          "keywords": ["boutique", "dtc", "regional", "small brand"],
+          "patch": {
+            "warehouse_name": "Boutique Regional DTC 3PL",
+            "rate_card": {
+              "first_pick_cents": 225,
+              "additional_pick_cents": 55,
+              "carton_pick_cents": 275,
+              "case_pick_replaces_first_pick": true,
+              "bin_monthly_cents": 1600,
+              "pallet_monthly_cents": 2400,
+              "billing_cycle_days": 30
+            }
+          },
+          "pills": [
+            { "label": "1st Pick", "value": "$2.25" },
+            { "label": "Add'l Pick", "value": "$0.55" },
+            { "label": "Bin / Pallet", "value": "$16 / $24" }
+          ]
+        },
+        {
+          "id": "3pl-shipbob-shipmonk",
+          "group": "DTC E-Commerce 3PLs",
+          "label": "ShipBob / ShipMonk Standard ($2.85 First Pick / $22 Bin)",
+          "subtitle": "Multi-node national DTC 3PL network rate-card benchmark",
+          "keywords": ["shipbob", "shipmonk", "national", "multi-node"],
+          "patch": {
+            "warehouse_name": "ShipBob / ShipMonk Standard Network",
+            "rate_card": {
+              "first_pick_cents": 285,
+              "additional_pick_cents": 75,
+              "carton_pick_cents": 350,
+              "case_pick_replaces_first_pick": true,
+              "bin_monthly_cents": 2200,
+              "pallet_monthly_cents": 4000,
+              "billing_cycle_days": 30
+            }
+          },
+          "pills": [
+            { "label": "1st Pick", "value": "$2.85" },
+            { "label": "Add'l Pick", "value": "$0.75" },
+            { "label": "Bin / Pallet", "value": "$22 / $40" }
+          ]
+        },
+        {
+          "id": "3pl-cold-chain-oversize",
+          "group": "Specialized / Cold-Chain 3PLs",
+          "label": "Cold-Chain / Oversize 3PL ($4.50 First Pick / $65 Pallet)",
+          "subtitle": "Temperature-controlled or heavy-goods warehouse with premium storage",
+          "keywords": ["cold-chain", "cold", "frozen", "oversize", "heavy"],
+          "patch": {
+            "warehouse_name": "Cold-Chain / Oversize Specialized 3PL",
+            "rate_card": {
+              "first_pick_cents": 450,
+              "additional_pick_cents": 125,
+              "carton_pick_cents": 525,
+              "case_pick_replaces_first_pick": false,
+              "bin_monthly_cents": 3500,
+              "pallet_monthly_cents": 6500,
+              "billing_cycle_days": 30
+            }
+          },
+          "pills": [
+            { "label": "1st Pick", "value": "$4.50" },
+            { "label": "Add'l Pick", "value": "$1.25" },
+            { "label": "Bin / Pallet", "value": "$35 / $65" }
+          ]
+        }
+      ]
+    },
+    "dol-perm-lca-prevailing-wage": {
+      "heading": "US Metro & SOC Prevailing Wage Preset Lookup",
+      "placeholder": "Filter US metro or SOC role (e.g., San Jose, NYC, Seattle, Software)...",
+      "scopeLabel": "US DOL / OFLC OEWS Only",
+      "scopeCaveat": "US federal statutory schedules (DOL / OFLC OEWS Prevailing Wage Levels I–IV for US H-1B LCA & PERM filings only) — sponsoring outside the US or using an alternative private wage survey? Expand Advanced / Manual Override below.",
+      "options": [
+        {
+          "id": "dol-sj-swe-l3",
+          "group": "Software Developers (SOC 15-1252)",
+          "label": "San Jose / Silicon Valley, CA — Software Developers (Level 3)",
+          "subtitle": "MSA 41940 · OEWS L1 $128,440 → L4 $218,320",
+          "keywords": [
+            "san jose",
+            "silicon valley",
+            "california",
+            "15-1252",
+            "software",
+            "level 3"
+          ],
+          "patch": {
+            "soc_code": "15-1252",
+            "msa_code": "41940",
+            "oes_level1_annual_usd_cents": 12844000,
+            "oes_level4_annual_usd_cents": 21832000,
+            "target_wage_level": 3,
+            "offered_annual_wage_usd_cents": 18500000,
+            "soc_msa_denial_rate_bps": 140
+          },
+          "pills": [
+            { "label": "SOC / MSA", "value": "15-1252 / 41940" },
+            { "label": "OEWS L1–L4", "value": "$128k–$218k" },
+            { "label": "Target Tier", "value": "Level 3" }
+          ]
+        },
+        {
+          "id": "dol-nyc-swe-l2",
+          "group": "Software Developers (SOC 15-1252)",
+          "label": "New York–Newark, NY-NJ — Software Developers (Level 2)",
+          "subtitle": "MSA 35620 · OEWS L1 $106,200 → L4 $184,500",
+          "keywords": ["new york", "nyc", "newark", "15-1252", "software", "level 2"],
+          "patch": {
+            "soc_code": "15-1252",
+            "msa_code": "35620",
+            "oes_level1_annual_usd_cents": 10620000,
+            "oes_level4_annual_usd_cents": 18450000,
+            "target_wage_level": 2,
+            "offered_annual_wage_usd_cents": 14500000,
+            "soc_msa_denial_rate_bps": 165
+          },
+          "pills": [
+            { "label": "SOC / MSA", "value": "15-1252 / 35620" },
+            { "label": "OEWS L1–L4", "value": "$106k–$185k" },
+            { "label": "Target Tier", "value": "Level 2" }
+          ]
+        },
+        {
+          "id": "dol-austin-swe-l1",
+          "group": "Software Developers (SOC 15-1252)",
+          "label": "Austin–Round Rock, TX — Software Developers (Level 1)",
+          "subtitle": "MSA 12420 · OEWS L1 $86,400 → L4 $156,800",
+          "keywords": ["austin", "texas", "15-1252", "software", "level 1", "entry"],
+          "patch": {
+            "soc_code": "15-1252",
+            "msa_code": "12420",
+            "oes_level1_annual_usd_cents": 8640000,
+            "oes_level4_annual_usd_cents": 15680000,
+            "target_wage_level": 1,
+            "offered_annual_wage_usd_cents": 10500000,
+            "soc_msa_denial_rate_bps": 120
+          },
+          "pills": [
+            { "label": "SOC / MSA", "value": "15-1252 / 12420" },
+            { "label": "OEWS L1–L4", "value": "$86k–$157k" },
+            { "label": "Target Tier", "value": "Level 1" }
+          ]
+        },
+        {
+          "id": "dol-seattle-ds-l3",
+          "group": "Data & Finance Roles",
+          "label": "Seattle–Tacoma–Bellevue, WA — Data Scientists (Level 3)",
+          "subtitle": "MSA 42660 · SOC 15-2051 · OEWS L1 $102,400 → L4 $179,200",
+          "keywords": ["seattle", "washington", "data scientist", "15-2051", "level 3"],
+          "patch": {
+            "soc_code": "15-2051",
+            "msa_code": "42660",
+            "oes_level1_annual_usd_cents": 10240000,
+            "oes_level4_annual_usd_cents": 17920000,
+            "target_wage_level": 3,
+            "offered_annual_wage_usd_cents": 16200000,
+            "soc_msa_denial_rate_bps": 130
+          },
+          "pills": [
+            { "label": "SOC / MSA", "value": "15-2051 / 42660" },
+            { "label": "OEWS L1–L4", "value": "$102k–$179k" },
+            { "label": "Target Tier", "value": "Level 3" }
+          ]
+        },
+        {
+          "id": "dol-nyc-fin-l4",
+          "group": "Data & Finance Roles",
+          "label": "New York–Newark, NY-NJ — Financial Analysts (Level 4)",
+          "subtitle": "MSA 35620 · SOC 13-2051 · OEWS L1 $84,200 → L4 $162,800",
+          "keywords": ["new york", "nyc", "finance", "financial analyst", "13-2051", "level 4"],
+          "patch": {
+            "soc_code": "13-2051",
+            "msa_code": "35620",
+            "oes_level1_annual_usd_cents": 8420000,
+            "oes_level4_annual_usd_cents": 16280000,
+            "target_wage_level": 4,
+            "offered_annual_wage_usd_cents": 17000000,
+            "soc_msa_denial_rate_bps": 190
+          },
+          "pills": [
+            { "label": "SOC / MSA", "value": "13-2051 / 35620" },
+            { "label": "OEWS L1–L4", "value": "$84k–$163k" },
+            { "label": "Target Tier", "value": "Level 4" }
+          ]
+        }
+      ]
+    },
+    "amazon-ppc-acos-vs-tacos-sponsored": {
+      "heading": "Amazon Category Margin & Attribution Benchmark Lookup",
+      "placeholder": "Filter categories (e.g., Supplements, Home & Kitchen, Electronics, Apparel)...",
+      "scopeLabel": "US Amazon Marketplace Benchmarks",
+      "scopeCaveat": "US Amazon Sponsored Ads category attribution & return-loss benchmarks — selling in EU/UK/JP marketplaces or running custom brand-defense assumptions? Expand Advanced / Manual Override below.",
+      "options": [
+        {
+          "id": "amz-ppc-supplements",
+          "group": "High-Margin / Consumables",
+          "label": "Supplements & Vitamins (High Branded Overlap, 100% Unsellable Returns)",
+          "subtitle": "High gross margin but consumable returns cannot be restocked",
+          "keywords": ["supplements", "vitamins", "health", "consumables"],
+          "patch": {
+            "brand_label": "US Supplements & Vitamins Benchmark",
+            "branded_organic_cannibalization_bps": 7200,
+            "cross_campaign_halo_overlap_bps": 4000,
+            "unsellable_return_bps": 10000,
+            "target_net_margin_bps": 2000
+          },
+          "pills": [
+            { "label": "Brand Cannib.", "value": "72%" },
+            { "label": "Halo Overlap", "value": "40%" },
+            { "label": "Unsellable Ret.", "value": "100%" },
+            { "label": "Target Margin", "value": "20%" }
+          ]
+        },
+        {
+          "id": "amz-ppc-home-kitchen",
+          "group": "Core Hardlines",
+          "label": "Home & Kitchen (Balanced Halo, 50% Unsellable Returns)",
+          "subtitle": "Mid-margin hardlines with moderate branded keyword cannibalization",
+          "keywords": ["home", "kitchen", "hardlines", "housewares"],
+          "patch": {
+            "brand_label": "US Home & Kitchen Benchmark",
+            "branded_organic_cannibalization_bps": 6500,
+            "cross_campaign_halo_overlap_bps": 3500,
+            "unsellable_return_bps": 5000,
+            "target_net_margin_bps": 1500
+          },
+          "pills": [
+            { "label": "Brand Cannib.", "value": "65%" },
+            { "label": "Halo Overlap", "value": "35%" },
+            { "label": "Unsellable Ret.", "value": "50%" },
+            { "label": "Target Margin", "value": "15%" }
+          ]
+        },
+        {
+          "id": "amz-ppc-electronics",
+          "group": "Core Hardlines",
+          "label": "Consumer Electronics (Tight Margin, 75% Unsellable Open-Box)",
+          "subtitle": "Lower net margin target with high open-box return depreciation",
+          "keywords": ["electronics", "gadgets", "tech", "open box"],
+          "patch": {
+            "brand_label": "US Consumer Electronics Benchmark",
+            "branded_organic_cannibalization_bps": 5800,
+            "cross_campaign_halo_overlap_bps": 3000,
+            "unsellable_return_bps": 7500,
+            "target_net_margin_bps": 1200
+          },
+          "pills": [
+            { "label": "Brand Cannib.", "value": "58%" },
+            { "label": "Halo Overlap", "value": "30%" },
+            { "label": "Unsellable Ret.", "value": "75%" },
+            { "label": "Target Margin", "value": "12%" }
+          ]
+        },
+        {
+          "id": "amz-ppc-apparel",
+          "group": "Softlines & Variations",
+          "label": "Apparel & Accessories (High Variant Halo, 30% Unsellable)",
+          "subtitle": "Size/color variations drive heavy cross-SKU halo double counting",
+          "keywords": ["apparel", "clothing", "fashion", "accessories", "variations"],
+          "patch": {
+            "brand_label": "US Apparel & Accessories Benchmark",
+            "branded_organic_cannibalization_bps": 6000,
+            "cross_campaign_halo_overlap_bps": 5000,
+            "unsellable_return_bps": 3000,
+            "target_net_margin_bps": 1600
+          },
+          "pills": [
+            { "label": "Brand Cannib.", "value": "60%" },
+            { "label": "Halo Overlap", "value": "50%" },
+            { "label": "Unsellable Ret.", "value": "30%" },
+            { "label": "Target Margin", "value": "16%" }
+          ]
+        }
+      ]
+    },
+    "chargeback-vamp-ratio-guard": {
+      "heading": "Visa VAMP Merchant Vertical Preset Lookup",
+      "placeholder": "Filter merchant verticals (e.g., SaaS, Apparel, Electronics, Subscription)...",
+      "scopeLabel": "US Visa VAMP 2026 Thresholds",
+      "scopeCaveat": "US Visa VAMP published program thresholds (0.90% Early Warning / 1.50% Excessive + 1,000 monthly TC40+TC15 floor) and US processor dispute fees — operating in EU/APAC Visa regions or on custom acquirer pricing? Expand Advanced / Manual Override below.",
+      "options": [
+        {
+          "id": "vamp-saas-digital",
+          "group": "Digital & Continuity Merchants",
+          "label": "SaaS / Digital Goods (Low Ticket, Friendly Fraud Heavy)",
+          "subtitle": "High transaction volume with recurring billing TC40/TC15 friendly fraud",
+          "keywords": ["saas", "digital", "software", "friendly fraud"],
+          "patch": {
+            "monthly_visa_settled_tx_count": 90000,
+            "monthly_tc40_fraud_count": 480,
+            "monthly_tc15_dispute_count": 440,
+            "monthly_ce3_deflected_count": 120,
+            "avg_dispute_amount_cents": 4900,
+            "processor_chargeback_fee_cents": 1500,
+            "vamp_penalty_per_dispute_cents": 800
+          },
+          "pills": [
+            { "label": "Monthly Visa Tx", "value": "90,000" },
+            { "label": "Avg Dispute", "value": "$49.00" },
+            { "label": "CB Fee", "value": "$15.00" }
+          ]
+        },
+        {
+          "id": "vamp-dtc-apparel",
+          "group": "Physical E-Commerce Merchants",
+          "label": "Physical DTC Apparel (Moderate Volume, Early Warning Zone)",
+          "subtitle": "Typical DTC apparel store approaching 0.90% VAMP early warning",
+          "keywords": ["apparel", "dtc", "clothing", "physical"],
+          "patch": {
+            "monthly_visa_settled_tx_count": 55000,
+            "monthly_tc40_fraud_count": 290,
+            "monthly_tc15_dispute_count": 310,
+            "monthly_ce3_deflected_count": 35,
+            "avg_dispute_amount_cents": 9200,
+            "processor_chargeback_fee_cents": 2000,
+            "vamp_penalty_per_dispute_cents": 800
+          },
+          "pills": [
+            { "label": "Monthly Visa Tx", "value": "55,000" },
+            { "label": "Avg Dispute", "value": "$92.00" },
+            { "label": "CB Fee", "value": "$20.00" }
+          ]
+        },
+        {
+          "id": "vamp-high-ticket-electronics",
+          "group": "Physical E-Commerce Merchants",
+          "label": "High-Ticket Consumer Electronics (Card-Testing / ATO Exposure)",
+          "subtitle": "High average ticket with elevated TC40 fraud alerts",
+          "keywords": ["electronics", "high ticket", "fraud", "tc40"],
+          "patch": {
+            "monthly_visa_settled_tx_count": 28000,
+            "monthly_tc40_fraud_count": 310,
+            "monthly_tc15_dispute_count": 220,
+            "monthly_ce3_deflected_count": 20,
+            "avg_dispute_amount_cents": 32500,
+            "processor_chargeback_fee_cents": 2500,
+            "vamp_penalty_per_dispute_cents": 800
+          },
+          "pills": [
+            { "label": "Monthly Visa Tx", "value": "28,000" },
+            { "label": "Avg Dispute", "value": "$325.00" },
+            { "label": "CB Fee", "value": "$25.00" }
+          ]
+        },
+        {
+          "id": "vamp-subscription-box",
+          "group": "Digital & Continuity Merchants",
+          "label": "Subscription Box / Continuity (Excessive 1.5%+ Penalty Risk)",
+          "subtitle": "High-volume continuity billing crossing 1,000-count floor and 1.50% ratio",
+          "keywords": ["subscription", "continuity", "box", "excessive", "penalty"],
+          "patch": {
+            "monthly_visa_settled_tx_count": 65000,
+            "monthly_tc40_fraud_count": 580,
+            "monthly_tc15_dispute_count": 540,
+            "monthly_ce3_deflected_count": 40,
+            "avg_dispute_amount_cents": 8500,
+            "processor_chargeback_fee_cents": 2500,
+            "vamp_penalty_per_dispute_cents": 800
+          },
+          "pills": [
+            { "label": "Monthly Visa Tx", "value": "65,000" },
+            { "label": "Avg Dispute", "value": "$85.00" },
+            { "label": "VAMP Penalty", "value": "$8.00/dispute" }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "package": "freight-and-3pl-benchmarks",
+  "generated_utc": "2026-12-25T23:20:00Z",
+  "license": "MIT",
+  "source_storefront": "https://feeleaks.com/",
+  "files": [
+    {
+      "path": "carrier_zone_tariffs_2026.json",
+      "sha256": "c34cf98cf6d5c74e45976e02fbb6f16539a7213c0e06f3a5bec0ee5afdd417c5",
+      "bytes": 1912
+    },
+    {
+      "path": "crm_tier_cliffs.json",
+      "sha256": "4192ad4bd5b2e637fa493a477263247f448256d37b0afa38e804a1c2e05c4669",
+      "bytes": 2711
+    },
+    {
+      "path": "platform-carrier-presets.json",
+      "sha256": "0c04ef0d81a8e5ff5d881df08fc2a94ceaffbeae74d205a8a11212071100746f",
+      "bytes": 43715
+    }
+  ]
+}

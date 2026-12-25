@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "package": "automotive-towing-and-marine",
+  "generated_utc": "2026-12-25T23:20:00Z",
+  "license": "MIT",
+  "source_storefront": "https://garageruler.com/",
+  "files": [
+    {
+      "path": "abyc_e11_ampacity_v1.json",
+      "sha256": "112ae1a24b25f07993171a32b72dbb07e4c922ee87153d248f1885d7e0db9281",
+      "bytes": 3958
+    },
+    {
+      "path": "ev_tow_vehicles_v1.json",
+      "sha256": "c6ac7b98d18eb455978f7625fd334893d6a812ecfe949ff17dc73016f0c2b8f8",
+      "bytes": 6846
+    },
+    {
+      "path": "fhwa_bridge_formula_b.json",
+      "sha256": "54b64e0c035ad05ecc22663444030438ff4d893912c92464eae706d8ef54eab3",
+      "bytes": 13372
+    }
+  ]
+}

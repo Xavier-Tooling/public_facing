@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "package": "travel-and-home-reference",
+  "generated_utc": "2026-12-25T23:20:00Z",
+  "license": "MIT",
+  "source_storefront": "https://everydayruler.com/",
+  "files": [
+    {
+      "path": "airline_carryon_bins_v1.json",
+      "sha256": "770503c206671a6c85313ab3922d593e035a12bd02604e7565331c2a9592a17c",
+      "bytes": 13126
+    },
+    {
+      "path": "reef_salt_mixes_v1.json",
+      "sha256": "e7ea917e7dd63f6443a544cf31ddbecc271a46dd13fbf9441a9fef16a576c873",
+      "bytes": 6001
+    }
+  ]
+}

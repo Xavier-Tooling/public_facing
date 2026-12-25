@@ -45,3 +45,11 @@ python3 scripts/verify_manifests.py
 - **Partnerships & Inquiries:** `partners@xaviertooling.com`
 - **Entity:** Xavier Tooling LLC, 502 W 7th St, Ste 100, Erie, PA 16502
 - **License:** MIT ([LICENSE](LICENSE))
+
+### Additional Storefront Datasets (Added Dec 2026)
+
+| Package | Storefront | Datasets |
+| --- | --- | --- |
+| [`datasets/automotive-towing-and-marine/`](datasets/automotive-towing-and-marine/) | [GarageRuler](https://garageruler.com/) | ABYC E-11 marine ampacity, EV tow vehicle specs, FHWA Bridge Formula B |
+| [`datasets/travel-and-home-reference/`](datasets/travel-and-home-reference/) | [EverydayRuler](https://everydayruler.com/) | Airline carry-on overhead bin dimensions, reef aquarium salt mixes |
+| [`datasets/freight-and-3pl-benchmarks/`](datasets/freight-and-3pl-benchmarks/) | [FeeLeaks](https://feeleaks.com/) | 2026 carrier zone tariffs, CRM tier cliffs, platform carrier presets |

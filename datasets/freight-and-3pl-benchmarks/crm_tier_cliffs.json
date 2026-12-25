@@ -1,0 +1,76 @@
+{
+  "version": "2026.1",
+  "role_email_prefixes": [
+    "info",
+    "support",
+    "sales",
+    "hello",
+    "admin",
+    "contact",
+    "billing",
+    "noreply",
+    "no-reply",
+    "office",
+    "team",
+    "help"
+  ],
+  "plans": {
+    "hubspot_starter": {
+      "label": "HubSpot Marketing Hub Starter",
+      "brackets": [
+        { "max_contacts": 1000, "monthly_list_price_cents": 2000 },
+        { "max_contacts": 3000, "monthly_list_price_cents": 5000 },
+        { "max_contacts": 5000, "monthly_list_price_cents": 8000 }
+      ],
+      "overage_increment_contacts": 1000,
+      "overage_increment_price_cents": 1500
+    },
+    "hubspot_pro": {
+      "label": "HubSpot Marketing Hub Pro",
+      "brackets": [
+        { "max_contacts": 2000, "monthly_list_price_cents": 89000 },
+        { "max_contacts": 7000, "monthly_list_price_cents": 114000 },
+        { "max_contacts": 12000, "monthly_list_price_cents": 139000 },
+        { "max_contacts": 17000, "monthly_list_price_cents": 164000 },
+        { "max_contacts": 22000, "monthly_list_price_cents": 189000 }
+      ],
+      "overage_increment_contacts": 5000,
+      "overage_increment_price_cents": 25000
+    },
+    "hubspot_enterprise": {
+      "label": "HubSpot Marketing Hub Enterprise",
+      "brackets": [
+        { "max_contacts": 10000, "monthly_list_price_cents": 360000 },
+        { "max_contacts": 20000, "monthly_list_price_cents": 370000 },
+        { "max_contacts": 30000, "monthly_list_price_cents": 380000 }
+      ],
+      "overage_increment_contacts": 10000,
+      "overage_increment_price_cents": 10000
+    },
+    "klaviyo_email": {
+      "label": "Klaviyo Email",
+      "brackets": [
+        { "max_contacts": 500, "monthly_list_price_cents": 2000 },
+        { "max_contacts": 1500, "monthly_list_price_cents": 4500 },
+        { "max_contacts": 5000, "monthly_list_price_cents": 10000 },
+        { "max_contacts": 10000, "monthly_list_price_cents": 15000 },
+        { "max_contacts": 15000, "monthly_list_price_cents": 22500 },
+        { "max_contacts": 25000, "monthly_list_price_cents": 40000 }
+      ],
+      "overage_increment_contacts": 5000,
+      "overage_increment_price_cents": 7500
+    },
+    "mailchimp_standard": {
+      "label": "Mailchimp Standard",
+      "brackets": [
+        { "max_contacts": 500, "monthly_list_price_cents": 2000 },
+        { "max_contacts": 2500, "monthly_list_price_cents": 6000 },
+        { "max_contacts": 5000, "monthly_list_price_cents": 10000 },
+        { "max_contacts": 10000, "monthly_list_price_cents": 13500 },
+        { "max_contacts": 15000, "monthly_list_price_cents": 19500 }
+      ],
+      "overage_increment_contacts": 5000,
+      "overage_increment_price_cents": 6500
+    }
+  }
+}
