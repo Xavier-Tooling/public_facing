@@ -13,6 +13,8 @@ Machine-readable, SHA-256 verified JSON tables extracted directly from our produ
 | [`datasets/cloud-gpu-finops/`](datasets/cloud-gpu-finops/) | 3 JSON | GPU VRAM & roofline specs, cloud egress/storage tariffs, NACHA ACH return codes | [bytetobill.com](https://bytetobill.com/) |
 | [`datasets/hardware-engineering-tables/`](datasets/hardware-engineering-tables/) | 3 JSON | AS568/JIS O-ring groove dimensions & elastomers, FCC/CISPR 32 EMC limits, PCB fab DRC & IPC-2221 constants | [benchruler.com](https://benchruler.com/) |
 | [`datasets/home-energy-reference-data/`](datasets/home-energy-reference-data/) | 5 JSON | 50-state DSIRE/IRA electrification rebates, ASHRAE climate zones, DOE CCMS heat pumps, EIA TOU tariffs, EV dimensions | [walltowatt.com](https://walltowatt.com/) |
+| [`datasets/trail-endurance-physics/`](datasets/trail-endurance-physics/) | 2 JSON | US rail-trail rolling resistance & grade registry, running shoe midsole foam physics | [trailphysics.com](https://trailphysics.com/) |
+| [`datasets/household-statutory-tables/`](datasets/household-statutory-tables/) | 4 JSON | TY 2026 IRS Pub 15-T brackets & 402(g) limits, DOCSIS 3.1 modems, FDA contact lens clones, CMS DME rental rules | [wallettraps.com](https://wallettraps.com/) |
 
 Verify all dataset SHA-256 checksums locally:
 

@@ -1,0 +1,51 @@
+[
+  {
+    "model_number": "SB6190",
+    "aliases": ["ARRISSB6190", "SB6190"],
+    "chipset": "Intel Puma 6",
+    "puma_flaw_severity": "CRITICAL_PUMA6",
+    "mid_split_certified_isps": []
+  },
+  {
+    "model_number": "TG1682G",
+    "aliases": ["TG1682G", "ARRISTG1682G"],
+    "chipset": "Intel Puma 6",
+    "puma_flaw_severity": "CRITICAL_PUMA6",
+    "mid_split_certified_isps": []
+  },
+  {
+    "model_number": "CGM4140COM",
+    "aliases": ["CGM4140COM", "XFINITYXB6", "XB6"],
+    "chipset": "Intel Puma 7",
+    "puma_flaw_severity": "WARN_PUMA7",
+    "mid_split_certified_isps": []
+  },
+  {
+    "model_number": "CODA56",
+    "aliases": ["HITRONCODA56", "CODA56"],
+    "chipset": "Broadcom",
+    "puma_flaw_severity": "NONE",
+    "mid_split_certified_isps": ["XFINITY", "SPECTRUM", "COX"]
+  },
+  {
+    "model_number": "S33",
+    "aliases": ["ARRISS33", "S33"],
+    "chipset": "Broadcom",
+    "puma_flaw_severity": "NONE",
+    "mid_split_certified_isps": ["COX", "SPECTRUM"]
+  },
+  {
+    "model_number": "CM3000",
+    "aliases": ["NETGEARCM3000", "CM3000"],
+    "chipset": "Broadcom",
+    "puma_flaw_severity": "NONE",
+    "mid_split_certified_isps": ["XFINITY", "COX", "SPECTRUM"]
+  },
+  {
+    "model_number": "XB8",
+    "aliases": ["XFINITYXB8", "XB8", "CGM4981COM"],
+    "chipset": "Broadcom",
+    "puma_flaw_severity": "NONE",
+    "mid_split_certified_isps": ["XFINITY"]
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "E0601": {
+    "description": "Continuous Positive Airway Pressure (CPAP) Device",
+    "medicare_cap_months": 13,
+    "commercial_default_cap_months": 10,
+    "transfers_title_at_cap": true,
+    "rul_months": 60,
+    "cash_retail_benchmark_cents": 84900,
+    "cms_citation": "CMS Medicare Benefit Policy Manual Ch. 15 § 110.3 & Claims Processing Ch. 20 § 30.5",
+    "cfr_citation": "42 CFR § 414.229"
+  },
+  "E0470": {
+    "description": "Respiratory Assist Device, Bi-Level Pressure Capability (BiPAP)",
+    "medicare_cap_months": 13,
+    "commercial_default_cap_months": 10,
+    "transfers_title_at_cap": true,
+    "rul_months": 60,
+    "cash_retail_benchmark_cents": 139900,
+    "cms_citation": "CMS Claims Processing Manual Ch. 20 § 30.5",
+    "cfr_citation": "42 CFR § 414.229"
+  },
+  "K0823": {
+    "description": "Power Wheelchair, Group 2 Standard, Captain's Chair",
+    "medicare_cap_months": 13,
+    "commercial_default_cap_months": 10,
+    "transfers_title_at_cap": true,
+    "rul_months": 60,
+    "cash_retail_benchmark_cents": 249900,
+    "cms_citation": "CMS Claims Processing Manual Ch. 20 § 30.5",
+    "cfr_citation": "42 CFR § 414.229"
+  },
+  "E1390": {
+    "description": "Oxygen Concentrator, Single Delivery Port, >85% Concentration",
+    "medicare_cap_months": 36,
+    "commercial_default_cap_months": 36,
+    "transfers_title_at_cap": false,
+    "rul_months": 60,
+    "cash_retail_benchmark_cents": 119900,
+    "cms_citation": "CMS Claims Processing Manual Ch. 20 § 30.6 (36-Month Cap / 5-Year RUL Service Rule)",
+    "cfr_citation": "42 CFR § 414.226"
+  }
+}

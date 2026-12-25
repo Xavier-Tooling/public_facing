@@ -1,0 +1,31 @@
+{
+  "package": "household-statutory-tables",
+  "license": "MIT",
+  "generated_at": "2026-12-25",
+  "files": [
+    {
+      "path": "irs-tables-2026.json",
+      "sha256": "99dec61d0565a0fa1c44e9137b1f33fc1951d30e472d9819ff94d6fd6ac1e28b",
+      "bytes": 2129,
+      "description": "TY 2026 IRS Pub 15-T percentage method brackets, standard deductions, and IRC 402(g) deferral limits"
+    },
+    {
+      "path": "docsis_modem_registry.json",
+      "sha256": "d9672341acf2d21cde20b9ae64a1057eac561b4d5bd592b1ae91c7770fc0cfe5",
+      "bytes": 1380,
+      "description": "Certified DOCSIS 3.1 cable modem OFDM channel and ISP compatibility reference registry"
+    },
+    {
+      "path": "fda_contact_lens_clones.json",
+      "sha256": "8c143c9480d543e78372e7a96e9f35e17fb8ce577f3ec39ca40075f2448ea5b5",
+      "bytes": 2057,
+      "description": "FDA 510(k) verified private-label to OEM contact lens brand-equivalent mapping"
+    },
+    {
+      "path": "dme_capped_rental_rules.v2026.json",
+      "sha256": "01b7efef2cd4eb0fb293f3fedbc4e9bca942c1de7cd9f47e1c35ab35fbc78d57",
+      "bytes": 1594,
+      "description": "CMS Medicare DME 13-month capped rental rules and CPAP buyout reference parameters"
+    }
+  ]
+}

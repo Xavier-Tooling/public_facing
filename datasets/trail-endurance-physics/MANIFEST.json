@@ -1,0 +1,19 @@
+{
+  "package": "trail-endurance-physics",
+  "license": "MIT",
+  "generated_at": "2026-12-25",
+  "files": [
+    {
+      "path": "us-rail-trails-registry.json",
+      "sha256": "99bcbcb4e17086cbd71fed6f72889aea86a11b7117ca6f543cae1f4cfad7b3dd",
+      "bytes": 16843,
+      "description": "Curated US rail-trail surface, distance, elevation gain, and rolling-resistance reference registry"
+    },
+    {
+      "path": "running-shoe-foams.json",
+      "sha256": "3ad669e62062777e78dde5cfce696235f0fab0c762d70431a510f0d5a3bd7cb4",
+      "bytes": 8077,
+      "description": "Midsole foam viscoelastic modulus, energy return, and cold-weather stiffening parameters"
+    }
+  ]
+}

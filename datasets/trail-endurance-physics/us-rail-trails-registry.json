@@ -1,0 +1,541 @@
+{
+  "schema_version": "1.0.0",
+  "source_note": "USGS elevation profiles & Rails-to-Trails Conservancy corridor specs (US rail-trails only).",
+  "trails": [
+    {
+      "id": "gap-cumberland-meyersdale",
+      "name": "Great Allegheny Passage (GAP) — Cumberland to Eastern Divide (MD/PA)",
+      "region": "Mid-Atlantic",
+      "elevation_m": 580,
+      "temp_c": 16,
+      "typical_stage_km": 52,
+      "primary_surface": "CRUSHED_LIMESTONE_DRY",
+      "segments": [
+        {
+          "distance_m": 38000,
+          "grade_bps": 175,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 2.0
+        },
+        {
+          "distance_m": 14000,
+          "grade_bps": -95,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 1.5
+        }
+      ]
+    },
+    {
+      "id": "co-canal-towpath",
+      "name": "C&O Canal Towpath — Harpers Ferry to Hancock (MD/WV)",
+      "region": "Mid-Atlantic",
+      "elevation_m": 140,
+      "temp_c": 18,
+      "typical_stage_km": 68,
+      "primary_surface": "CRUSHED_LIMESTONE_WET",
+      "segments": [
+        {
+          "distance_m": 44000,
+          "grade_bps": 18,
+          "surface": "CRUSHED_LIMESTONE_WET",
+          "headwind_mps": 2.2
+        },
+        { "distance_m": 24000, "grade_bps": 12, "surface": "HARDPACK_DIRT", "headwind_mps": 2.0 }
+      ]
+    },
+    {
+      "id": "virginia-creeper-trail",
+      "name": "Virginia Creeper Trail — Whitetop to Damascus (VA)",
+      "region": "Southeast",
+      "elevation_m": 890,
+      "temp_c": 15,
+      "typical_stage_km": 55,
+      "primary_surface": "CRUSHED_LIMESTONE_DRY",
+      "segments": [
+        {
+          "distance_m": 27500,
+          "grade_bps": 280,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 1.5
+        },
+        {
+          "distance_m": 27500,
+          "grade_bps": -280,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 1.0
+        }
+      ]
+    },
+    {
+      "id": "greenbrier-river-trail",
+      "name": "Greenbrier River Trail — Cass to Marlinton (WV)",
+      "region": "Mid-Atlantic",
+      "elevation_m": 710,
+      "temp_c": 16,
+      "typical_stage_km": 60,
+      "primary_surface": "CRUSHED_LIMESTONE_DRY",
+      "segments": [
+        {
+          "distance_m": 36000,
+          "grade_bps": 55,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 1.5
+        },
+        { "distance_m": 24000, "grade_bps": 40, "surface": "HARDPACK_DIRT", "headwind_mps": 1.5 }
+      ]
+    },
+    {
+      "id": "pine-creek-rail-trail",
+      "name": "Pine Creek Rail Trail — Wellsboro to Jersey Shore (PA)",
+      "region": "Mid-Atlantic",
+      "elevation_m": 320,
+      "temp_c": 15,
+      "typical_stage_km": 62,
+      "primary_surface": "CRUSHED_LIMESTONE_DRY",
+      "segments": [
+        {
+          "distance_m": 42000,
+          "grade_bps": 35,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 1.8
+        },
+        {
+          "distance_m": 20000,
+          "grade_bps": -45,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 1.5
+        }
+      ]
+    },
+    {
+      "id": "d-and-l-trail-pa",
+      "name": "D&L Trail — Lehigh Gorge to Jim Thorpe (PA)",
+      "region": "Mid-Atlantic",
+      "elevation_m": 280,
+      "temp_c": 16,
+      "typical_stage_km": 56,
+      "primary_surface": "CRUSHED_LIMESTONE_DRY",
+      "segments": [
+        {
+          "distance_m": 38000,
+          "grade_bps": 85,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 1.8
+        },
+        { "distance_m": 18000, "grade_bps": -60, "surface": "LOOSE_GRAVEL", "headwind_mps": 1.5 }
+      ]
+    },
+    {
+      "id": "erie-canalway-trail",
+      "name": "Erie Canalway Trail — Rochester to Syracuse (NY)",
+      "region": "Northeast",
+      "elevation_m": 145,
+      "temp_c": 17,
+      "typical_stage_km": 74,
+      "primary_surface": "CRUSHED_LIMESTONE_DRY",
+      "segments": [
+        {
+          "distance_m": 48000,
+          "grade_bps": 10,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 2.5
+        },
+        { "distance_m": 26000, "grade_bps": 5, "surface": "PAVED_ASPHALT", "headwind_mps": 2.5 }
+      ]
+    },
+    {
+      "id": "lamoille-valley-rail-trail",
+      "name": "Lamoille Valley Rail Trail — St. Johnsbury to Morrisville (VT)",
+      "region": "Northeast",
+      "elevation_m": 310,
+      "temp_c": 14,
+      "typical_stage_km": 64,
+      "primary_surface": "CRUSHED_LIMESTONE_DRY",
+      "segments": [
+        {
+          "distance_m": 36000,
+          "grade_bps": 110,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 2.0
+        },
+        {
+          "distance_m": 28000,
+          "grade_bps": -90,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 2.0
+        }
+      ]
+    },
+    {
+      "id": "cape-cod-rail-trail",
+      "name": "Cape Cod Rail Trail — Yarmouth to Wellfleet (MA)",
+      "region": "Northeast",
+      "elevation_m": 25,
+      "temp_c": 19,
+      "typical_stage_km": 44,
+      "primary_surface": "PAVED_ASPHALT",
+      "segments": [
+        { "distance_m": 28000, "grade_bps": 25, "surface": "PAVED_ASPHALT", "headwind_mps": 3.5 },
+        { "distance_m": 16000, "grade_bps": -15, "surface": "PAVED_ASPHALT", "headwind_mps": 3.0 }
+      ]
+    },
+    {
+      "id": "minuteman-bikeway-reformatory",
+      "name": "Minuteman Bikeway + Bruce Freeman Rail Trail (MA)",
+      "region": "Northeast",
+      "elevation_m": 55,
+      "temp_c": 17,
+      "typical_stage_km": 52,
+      "primary_surface": "PAVED_ASPHALT",
+      "segments": [
+        { "distance_m": 34000, "grade_bps": 30, "surface": "PAVED_ASPHALT", "headwind_mps": 2.0 },
+        {
+          "distance_m": 18000,
+          "grade_bps": 15,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 2.0
+        }
+      ]
+    },
+    {
+      "id": "katy-trail-mo",
+      "name": "Katy Trail State Park — Rocheport to St. Charles (MO)",
+      "region": "Midwest",
+      "elevation_m": 190,
+      "temp_c": 21,
+      "typical_stage_km": 78,
+      "primary_surface": "CRUSHED_LIMESTONE_DRY",
+      "segments": [
+        {
+          "distance_m": 54000,
+          "grade_bps": 12,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 3.0
+        },
+        {
+          "distance_m": 24000,
+          "grade_bps": -10,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 2.5
+        }
+      ]
+    },
+    {
+      "id": "mickelson-trail-sd",
+      "name": "George S. Mickelson Trail — Deadwood to Hill City (SD)",
+      "region": "Mountain West",
+      "elevation_m": 1650,
+      "temp_c": 15,
+      "typical_stage_km": 68,
+      "primary_surface": "CRUSHED_LIMESTONE_DRY",
+      "segments": [
+        {
+          "distance_m": 38000,
+          "grade_bps": 240,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 2.5
+        },
+        {
+          "distance_m": 30000,
+          "grade_bps": -180,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 2.0
+        }
+      ]
+    },
+    {
+      "id": "cowboy-trail-ne",
+      "name": "Cowboy Recreation & Nature Trail — Valentine to Ainsworth (NE)",
+      "region": "Midwest",
+      "elevation_m": 780,
+      "temp_c": 20,
+      "typical_stage_km": 72,
+      "primary_surface": "LOOSE_GRAVEL",
+      "segments": [
+        {
+          "distance_m": 46000,
+          "grade_bps": 35,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 4.5
+        },
+        { "distance_m": 26000, "grade_bps": 20, "surface": "LOOSE_GRAVEL", "headwind_mps": 4.0 }
+      ]
+    },
+    {
+      "id": "root-river-state-trail-mn",
+      "name": "Root River State Trail — Lanesboro to Houston (MN)",
+      "region": "Midwest",
+      "elevation_m": 250,
+      "temp_c": 17,
+      "typical_stage_km": 60,
+      "primary_surface": "PAVED_ASPHALT",
+      "segments": [
+        { "distance_m": 38000, "grade_bps": 20, "surface": "PAVED_ASPHALT", "headwind_mps": 2.0 },
+        { "distance_m": 22000, "grade_bps": -15, "surface": "PAVED_ASPHALT", "headwind_mps": 2.0 }
+      ]
+    },
+    {
+      "id": "paul-bunyan-trail-mn",
+      "name": "Paul Bunyan State Trail — Brainerd to Bemidji (MN)",
+      "region": "Midwest",
+      "elevation_m": 410,
+      "temp_c": 16,
+      "typical_stage_km": 75,
+      "primary_surface": "PAVED_ASPHALT",
+      "segments": [
+        { "distance_m": 50000, "grade_bps": 25, "surface": "PAVED_ASPHALT", "headwind_mps": 2.5 },
+        { "distance_m": 25000, "grade_bps": 15, "surface": "PAVED_ASPHALT", "headwind_mps": 2.5 }
+      ]
+    },
+    {
+      "id": "elroy-sparta-trail-wi",
+      "name": "Elroy-Sparta State Trail — Elroy to Sparta (WI)",
+      "region": "Midwest",
+      "elevation_m": 310,
+      "temp_c": 17,
+      "typical_stage_km": 52,
+      "primary_surface": "CRUSHED_LIMESTONE_DRY",
+      "segments": [
+        {
+          "distance_m": 28000,
+          "grade_bps": 120,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 2.0
+        },
+        {
+          "distance_m": 24000,
+          "grade_bps": -105,
+          "surface": "CRUSHED_LIMESTONE_WET",
+          "headwind_mps": 1.8
+        }
+      ]
+    },
+    {
+      "id": "high-trestle-trail-ia",
+      "name": "High Trestle Trail + Raccoon River Valley Loop (IA)",
+      "region": "Midwest",
+      "elevation_m": 295,
+      "temp_c": 19,
+      "typical_stage_km": 66,
+      "primary_surface": "PAVED_ASPHALT",
+      "segments": [
+        { "distance_m": 42000, "grade_bps": 15, "surface": "PAVED_ASPHALT", "headwind_mps": 3.5 },
+        { "distance_m": 24000, "grade_bps": 10, "surface": "PAVED_ASPHALT", "headwind_mps": 3.0 }
+      ]
+    },
+    {
+      "id": "ohio-to-erie-trail",
+      "name": "Ohio to Erie Trail — Xenia to Columbus (OH)",
+      "region": "Midwest",
+      "elevation_m": 270,
+      "temp_c": 18,
+      "typical_stage_km": 74,
+      "primary_surface": "PAVED_ASPHALT",
+      "segments": [
+        { "distance_m": 52000, "grade_bps": 20, "surface": "PAVED_ASPHALT", "headwind_mps": 2.5 },
+        {
+          "distance_m": 22000,
+          "grade_bps": 10,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 2.0
+        }
+      ]
+    },
+    {
+      "id": "flint-hills-trail-ks",
+      "name": "Flint Hills Trail State Park — Osawatomie to Council Grove (KS)",
+      "region": "Midwest",
+      "elevation_m": 360,
+      "temp_c": 21,
+      "typical_stage_km": 72,
+      "primary_surface": "CRUSHED_LIMESTONE_DRY",
+      "segments": [
+        {
+          "distance_m": 44000,
+          "grade_bps": 45,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 4.2
+        },
+        { "distance_m": 28000, "grade_bps": 30, "surface": "LOOSE_GRAVEL", "headwind_mps": 3.8 }
+      ]
+    },
+    {
+      "id": "kal-haven-trail-mi",
+      "name": "Kal-Haven Trail — Kalamazoo to South Haven (MI)",
+      "region": "Midwest",
+      "elevation_m": 225,
+      "temp_c": 17,
+      "typical_stage_km": 54,
+      "primary_surface": "CRUSHED_LIMESTONE_DRY",
+      "segments": [
+        {
+          "distance_m": 36000,
+          "grade_bps": 15,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 2.8
+        },
+        {
+          "distance_m": 18000,
+          "grade_bps": -20,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 2.5
+        }
+      ]
+    },
+    {
+      "id": "silver-comet-chief-ladiga",
+      "name": "Silver Comet + Chief Ladiga Trail (GA/AL)",
+      "region": "Southeast",
+      "elevation_m": 290,
+      "temp_c": 22,
+      "typical_stage_km": 76,
+      "primary_surface": "PAVED_ASPHALT",
+      "segments": [
+        { "distance_m": 48000, "grade_bps": 45, "surface": "PAVED_ASPHALT", "headwind_mps": 2.0 },
+        { "distance_m": 28000, "grade_bps": -30, "surface": "PAVED_ASPHALT", "headwind_mps": 1.8 }
+      ]
+    },
+    {
+      "id": "withlacoochee-state-trail-fl",
+      "name": "Withlacoochee State Trail — Inverness to Trilby (FL)",
+      "region": "Southeast",
+      "elevation_m": 22,
+      "temp_c": 25,
+      "typical_stage_km": 74,
+      "primary_surface": "PAVED_ASPHALT",
+      "segments": [
+        { "distance_m": 44000, "grade_bps": 5, "surface": "PAVED_ASPHALT", "headwind_mps": 2.5 },
+        { "distance_m": 30000, "grade_bps": 5, "surface": "PAVED_ASPHALT", "headwind_mps": 2.0 }
+      ]
+    },
+    {
+      "id": "swamp-rabbit-trail-sc",
+      "name": "Prisma Health Swamp Rabbit Trail — Greenville to Travelers Rest (SC)",
+      "region": "Southeast",
+      "elevation_m": 315,
+      "temp_c": 21,
+      "typical_stage_km": 45,
+      "primary_surface": "PAVED_ASPHALT",
+      "segments": [
+        { "distance_m": 26000, "grade_bps": 65, "surface": "PAVED_ASPHALT", "headwind_mps": 1.5 },
+        { "distance_m": 19000, "grade_bps": -55, "surface": "PAVED_ASPHALT", "headwind_mps": 1.5 }
+      ]
+    },
+    {
+      "id": "trail-of-the-coeur-dalenes-id",
+      "name": "Trail of the Coeur d'Alenes — Mullan to Plummer (ID)",
+      "region": "Pacific Northwest",
+      "elevation_m": 780,
+      "temp_c": 16,
+      "typical_stage_km": 72,
+      "primary_surface": "PAVED_ASPHALT",
+      "segments": [
+        { "distance_m": 42000, "grade_bps": 40, "surface": "PAVED_ASPHALT", "headwind_mps": 2.2 },
+        { "distance_m": 30000, "grade_bps": -35, "surface": "PAVED_ASPHALT", "headwind_mps": 2.0 }
+      ]
+    },
+    {
+      "id": "route-of-the-hiawatha-id-mt",
+      "name": "Route of the Hiawatha — Taft Tunnel to Pearson (ID/MT)",
+      "region": "Mountain West",
+      "elevation_m": 1150,
+      "temp_c": 13,
+      "typical_stage_km": 48,
+      "primary_surface": "CRUSHED_LIMESTONE_WET",
+      "segments": [
+        {
+          "distance_m": 24000,
+          "grade_bps": 170,
+          "surface": "CRUSHED_LIMESTONE_WET",
+          "headwind_mps": 1.8
+        },
+        {
+          "distance_m": 24000,
+          "grade_bps": -170,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 1.5
+        }
+      ]
+    },
+    {
+      "id": "palouse-to-cascades-wa",
+      "name": "Palouse to Cascades State Park Trail — Rattlesnake to Cle Elum (WA)",
+      "region": "Pacific Northwest",
+      "elevation_m": 690,
+      "temp_c": 14,
+      "typical_stage_km": 68,
+      "primary_surface": "LOOSE_GRAVEL",
+      "segments": [
+        {
+          "distance_m": 38000,
+          "grade_bps": 185,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 2.5
+        },
+        { "distance_m": 30000, "grade_bps": -80, "surface": "LOOSE_GRAVEL", "headwind_mps": 2.2 }
+      ]
+    },
+    {
+      "id": "olympic-discovery-trail-wa",
+      "name": "Olympic Discovery Trail — Port Townsend to Port Angeles (WA)",
+      "region": "Pacific Northwest",
+      "elevation_m": 95,
+      "temp_c": 14,
+      "typical_stage_km": 66,
+      "primary_surface": "PAVED_ASPHALT",
+      "segments": [
+        { "distance_m": 44000, "grade_bps": 60, "surface": "PAVED_ASPHALT", "headwind_mps": 2.8 },
+        { "distance_m": 22000, "grade_bps": 45, "surface": "HARDPACK_DIRT", "headwind_mps": 2.5 }
+      ]
+    },
+    {
+      "id": "banks-vernonia-trail-or",
+      "name": "Banks-Vernonia State Trail — Banks to Vernonia (OR)",
+      "region": "Pacific Northwest",
+      "elevation_m": 240,
+      "temp_c": 15,
+      "typical_stage_km": 68,
+      "primary_surface": "PAVED_ASPHALT",
+      "segments": [
+        { "distance_m": 34000, "grade_bps": 160, "surface": "PAVED_ASPHALT", "headwind_mps": 1.8 },
+        { "distance_m": 34000, "grade_bps": -160, "surface": "PAVED_ASPHALT", "headwind_mps": 1.5 }
+      ]
+    },
+    {
+      "id": "rio-grande-trail-co",
+      "name": "Rio Grande Trail — Glenwood Springs to Aspen (CO)",
+      "region": "Mountain West",
+      "elevation_m": 2080,
+      "temp_c": 14,
+      "typical_stage_km": 67,
+      "primary_surface": "PAVED_ASPHALT",
+      "segments": [
+        { "distance_m": 45000, "grade_bps": 145, "surface": "PAVED_ASPHALT", "headwind_mps": 2.2 },
+        {
+          "distance_m": 22000,
+          "grade_bps": 110,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 2.0
+        }
+      ]
+    },
+    {
+      "id": "historic-union-pacific-ut",
+      "name": "Historic Union Pacific Rail Trail — Park City to Echo (UT)",
+      "region": "Mountain West",
+      "elevation_m": 1820,
+      "temp_c": 16,
+      "typical_stage_km": 46,
+      "primary_surface": "CRUSHED_LIMESTONE_DRY",
+      "segments": [
+        {
+          "distance_m": 24000,
+          "grade_bps": 115,
+          "surface": "CRUSHED_LIMESTONE_DRY",
+          "headwind_mps": 2.5
+        },
+        { "distance_m": 22000, "grade_bps": -115, "surface": "HARDPACK_DIRT", "headwind_mps": 2.0 }
+      ]
+    }
+  ]
+}

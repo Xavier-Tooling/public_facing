@@ -1,0 +1,65 @@
+{
+  "tax_year": 2026,
+  "source": "IRS Rev. Proc. 2025-32 & Pub 15-T (TY 2026)",
+  "section_402g_base_cents": 2450000,
+  "catchup_50_plus_cents": 800000,
+  "super_catchup_60_63_cents": 1125000,
+  "roth_catchup_fica_threshold_cents": 15000000,
+  "section_401a17_comp_cap_cents": 36000000,
+  "section_415c_limit_cents": 7200000,
+  "standard_deduction_cents": {
+    "single": 1610000,
+    "mfs": 1610000,
+    "mfj": 3220000,
+    "hoh": 2415000
+  },
+  "brackets_cents": {
+    "single": [
+      { "up_to": 1240000, "rate_bps": 1000 },
+      { "up_to": 5040000, "rate_bps": 1200 },
+      { "up_to": 10570000, "rate_bps": 2200 },
+      { "up_to": 20177500, "rate_bps": 2400 },
+      { "up_to": 25622500, "rate_bps": 3200 },
+      { "up_to": 64060000, "rate_bps": 3500 },
+      { "up_to": null, "rate_bps": 3700 }
+    ],
+    "mfs": [
+      { "up_to": 1240000, "rate_bps": 1000 },
+      { "up_to": 5040000, "rate_bps": 1200 },
+      { "up_to": 10570000, "rate_bps": 2200 },
+      { "up_to": 20177500, "rate_bps": 2400 },
+      { "up_to": 25622500, "rate_bps": 3200 },
+      { "up_to": 38435000, "rate_bps": 3500 },
+      { "up_to": null, "rate_bps": 3700 }
+    ],
+    "mfj": [
+      { "up_to": 2480000, "rate_bps": 1000 },
+      { "up_to": 10080000, "rate_bps": 1200 },
+      { "up_to": 21140000, "rate_bps": 2200 },
+      { "up_to": 40355000, "rate_bps": 2400 },
+      { "up_to": 51245000, "rate_bps": 3200 },
+      { "up_to": 76870000, "rate_bps": 3500 },
+      { "up_to": null, "rate_bps": 3700 }
+    ],
+    "hoh": [
+      { "up_to": 1770000, "rate_bps": 1000 },
+      { "up_to": 6745000, "rate_bps": 1200 },
+      { "up_to": 10570000, "rate_bps": 2200 },
+      { "up_to": 20175000, "rate_bps": 2400 },
+      { "up_to": 25620000, "rate_bps": 3200 },
+      { "up_to": 64060000, "rate_bps": 3500 },
+      { "up_to": null, "rate_bps": 3700 }
+    ]
+  },
+  "fica": {
+    "oasdi_wage_base_cents": 18450000,
+    "employer_addl_medicare_threshold_cents": 20000000,
+    "addl_medicare_threshold_cents": {
+      "single": 20000000,
+      "mfs": 12500000,
+      "mfj": 25000000,
+      "hoh": 20000000
+    }
+  },
+  "benchmark_hysa_apy_bps": 430
+}

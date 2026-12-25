@@ -1,0 +1,294 @@
+{
+  "schema_version": "1.0.0",
+  "source_note": "Curated midsole polymer classifications mapped to PEBA, Aliphatic TPU (A-TPU), Supercritical EVA, and Standard EVA.",
+  "shoes": [
+    {
+      "id": "nike-vaporfly-3",
+      "name": "Nike Vaporfly 3",
+      "brand": "Nike",
+      "foam_type": "PEBA",
+      "foam_compound": "ZoomX (PEBA)",
+      "category": "Marathon Racer"
+    },
+    {
+      "id": "nike-alphafly-3",
+      "name": "Nike Alphafly 3",
+      "brand": "Nike",
+      "foam_type": "PEBA",
+      "foam_compound": "ZoomX (PEBA)",
+      "category": "Marathon Racer"
+    },
+    {
+      "id": "nike-invincible-3",
+      "name": "Nike Invincible 3",
+      "brand": "Nike",
+      "foam_type": "PEBA",
+      "foam_compound": "ZoomX (PEBA)",
+      "category": "Max Cushion Trainer"
+    },
+    {
+      "id": "nike-pegasus-41",
+      "name": "Nike Pegasus 41",
+      "brand": "Nike",
+      "foam_type": "SC_EVA",
+      "foam_compound": "ReactX (TPE/EVA blend)",
+      "category": "Daily Trainer"
+    },
+    {
+      "id": "nike-vomero-17",
+      "name": "Nike Vomero 17",
+      "brand": "Nike",
+      "foam_type": "PEBA",
+      "foam_compound": "ZoomX + Cushlon 3.0",
+      "category": "Cushioned Daily"
+    },
+    {
+      "id": "hoka-clifton-9",
+      "name": "Hoka Clifton 9",
+      "brand": "Hoka",
+      "foam_type": "STD_EVA",
+      "foam_compound": "CMEVA",
+      "category": "Daily Trainer"
+    },
+    {
+      "id": "hoka-mach-6",
+      "name": "Hoka Mach 6",
+      "brand": "Hoka",
+      "foam_type": "SC_EVA",
+      "foam_compound": "Supercritical EVA",
+      "category": "Tempo Daily"
+    },
+    {
+      "id": "hoka-mach-x-2",
+      "name": "Hoka Mach X 2",
+      "brand": "Hoka",
+      "foam_type": "PEBA",
+      "foam_compound": "PEBA + Supercritical EVA",
+      "category": "Super Trainer"
+    },
+    {
+      "id": "hoka-cielo-x1",
+      "name": "Hoka Cielo X1",
+      "brand": "Hoka",
+      "foam_type": "PEBA",
+      "foam_compound": "Dual-layer PEBA",
+      "category": "Marathon Racer"
+    },
+    {
+      "id": "hoka-bondi-8",
+      "name": "Hoka Bondi 8",
+      "brand": "Hoka",
+      "foam_type": "STD_EVA",
+      "foam_compound": "Compression-molded EVA",
+      "category": "Max Cushion"
+    },
+    {
+      "id": "saucony-endorphin-speed-4",
+      "name": "Saucony Endorphin Speed 4",
+      "brand": "Saucony",
+      "foam_type": "PEBA",
+      "foam_compound": "PWRRUN PB (Beaded PEBA)",
+      "category": "Speed / Tempo"
+    },
+    {
+      "id": "saucony-endorphin-pro-4",
+      "name": "Saucony Endorphin Pro 4",
+      "brand": "Saucony",
+      "foam_type": "PEBA",
+      "foam_compound": "PWRRUN HG + PWRRUN PB",
+      "category": "Marathon Racer"
+    },
+    {
+      "id": "saucony-triumph-22",
+      "name": "Saucony Triumph 22",
+      "brand": "Saucony",
+      "foam_type": "PEBA",
+      "foam_compound": "PWRRUN PB (PEBA)",
+      "category": "Max Cushion Daily"
+    },
+    {
+      "id": "saucony-ride-17",
+      "name": "Saucony Ride 17",
+      "brand": "Saucony",
+      "foam_type": "ATPU",
+      "foam_compound": "PWRRUN+ (Beaded TPU)",
+      "category": "Daily Trainer"
+    },
+    {
+      "id": "saucony-kinvara-15",
+      "name": "Saucony Kinvara 15",
+      "brand": "Saucony",
+      "foam_type": "STD_EVA",
+      "foam_compound": "PWRRUN (EVA blend)",
+      "category": "Lightweight Trainer"
+    },
+    {
+      "id": "asics-novablast-4",
+      "name": "ASICS Novablast 4",
+      "brand": "ASICS",
+      "foam_type": "SC_EVA",
+      "foam_compound": "FF Blast+ Eco",
+      "category": "Daily Trainer"
+    },
+    {
+      "id": "asics-superblast-2",
+      "name": "ASICS Superblast 2",
+      "brand": "ASICS",
+      "foam_type": "PEBA",
+      "foam_compound": "FF Turbo+ (PEBA) + FF Blast+",
+      "category": "Super Trainer"
+    },
+    {
+      "id": "asics-metaspeed-sky-paris",
+      "name": "ASICS Metaspeed Sky Paris",
+      "brand": "ASICS",
+      "foam_type": "PEBA",
+      "foam_compound": "FF Turbo+ (PEBA)",
+      "category": "Marathon Racer"
+    },
+    {
+      "id": "asics-gel-nimbus-26",
+      "name": "ASICS Gel-Nimbus 26",
+      "brand": "ASICS",
+      "foam_type": "SC_EVA",
+      "foam_compound": "FF Blast+ Eco",
+      "category": "Max Cushion"
+    },
+    {
+      "id": "asics-gel-kayano-31",
+      "name": "ASICS Gel-Kayano 31",
+      "brand": "ASICS",
+      "foam_type": "SC_EVA",
+      "foam_compound": "FF Blast+ Eco",
+      "category": "Stability Trainer"
+    },
+    {
+      "id": "brooks-ghost-16",
+      "name": "Brooks Ghost 16",
+      "brand": "Brooks",
+      "foam_type": "SC_EVA",
+      "foam_compound": "DNA Loft v3 (Nitrogen EVA)",
+      "category": "Daily Trainer"
+    },
+    {
+      "id": "brooks-glycerin-21",
+      "name": "Brooks Glycerin 21",
+      "brand": "Brooks",
+      "foam_type": "SC_EVA",
+      "foam_compound": "DNA Loft v3 (Nitrogen EVA)",
+      "category": "Max Cushion"
+    },
+    {
+      "id": "brooks-hyperion-max-2",
+      "name": "Brooks Hyperion Max 2",
+      "brand": "Brooks",
+      "foam_type": "SC_EVA",
+      "foam_compound": "DNA Flash v2 (Nitrogen EVA)",
+      "category": "Tempo Trainer"
+    },
+    {
+      "id": "brooks-hyperion-elite-4",
+      "name": "Brooks Hyperion Elite 4",
+      "brand": "Brooks",
+      "foam_type": "PEBA",
+      "foam_compound": "DNA Gold (PEBA)",
+      "category": "Marathon Racer"
+    },
+    {
+      "id": "adidas-adios-pro-3",
+      "name": "Adidas Adizero Adios Pro 3",
+      "brand": "Adidas",
+      "foam_type": "ATPU",
+      "foam_compound": "Lightstrike Pro (TPEE/A-TPU class)",
+      "category": "Marathon Racer"
+    },
+    {
+      "id": "adidas-boston-12",
+      "name": "Adidas Adizero Boston 12",
+      "brand": "Adidas",
+      "foam_type": "ATPU",
+      "foam_compound": "Lightstrike Pro + Lightstrike 2.0",
+      "category": "Tempo Trainer"
+    },
+    {
+      "id": "adidas-sl2",
+      "name": "Adidas Adizero SL2",
+      "brand": "Adidas",
+      "foam_type": "ATPU",
+      "foam_compound": "Lightstrike Pro core + EVA",
+      "category": "Daily Trainer"
+    },
+    {
+      "id": "adidas-ultraboost-5x",
+      "name": "Adidas Ultraboost 5X",
+      "brand": "Adidas",
+      "foam_type": "ATPU",
+      "foam_compound": "Light Boost (eTPU)",
+      "category": "Cushioned Daily"
+    },
+    {
+      "id": "nb-fuelcell-rebel-v4",
+      "name": "New Balance FuelCell Rebel v4",
+      "brand": "New Balance",
+      "foam_type": "PEBA",
+      "foam_compound": "FuelCell (PEBA/EVA blend)",
+      "category": "Lightweight Daily"
+    },
+    {
+      "id": "nb-sc-elite-v4",
+      "name": "New Balance FuelCell SC Elite v4",
+      "brand": "New Balance",
+      "foam_type": "PEBA",
+      "foam_compound": "100% PEBA FuelCell",
+      "category": "Marathon Racer"
+    },
+    {
+      "id": "nb-fresh-foam-1080v13",
+      "name": "New Balance Fresh Foam X 1080v13",
+      "brand": "New Balance",
+      "foam_type": "STD_EVA",
+      "foam_compound": "Fresh Foam X (Soft EVA)",
+      "category": "Max Cushion"
+    },
+    {
+      "id": "puma-deviate-nitro-3",
+      "name": "Puma Deviate Nitro 3",
+      "brand": "Puma",
+      "foam_type": "ATPU",
+      "foam_compound": "Nitrofoam (Supercritical TPU/PEBA)",
+      "category": "Tempo / Daily"
+    },
+    {
+      "id": "puma-deviate-nitro-elite-3",
+      "name": "Puma Deviate Nitro Elite 3",
+      "brand": "Puma",
+      "foam_type": "ATPU",
+      "foam_compound": "Nitrofoam Elite (Aliphatic TPU)",
+      "category": "Marathon Racer"
+    },
+    {
+      "id": "on-cloudmonster-2",
+      "name": "On Cloudmonster 2",
+      "brand": "On",
+      "foam_type": "SC_EVA",
+      "foam_compound": "Dual-density Helion (EVA/OBC)",
+      "category": "Max Cushion"
+    },
+    {
+      "id": "altra-escalante-4",
+      "name": "Altra Escalante 4",
+      "brand": "Altra",
+      "foam_type": "ATPU",
+      "foam_compound": "Altra EGO (TPU/EVA blend)",
+      "category": "Zero-Drop Daily"
+    },
+    {
+      "id": "mizuno-wave-rider-28",
+      "name": "Mizuno Wave Rider 28",
+      "brand": "Mizuno",
+      "foam_type": "SC_EVA",
+      "foam_compound": "Enerzy Nxt (Supercritical EVA)",
+      "category": "Daily Trainer"
+    }
+  ]
+}
