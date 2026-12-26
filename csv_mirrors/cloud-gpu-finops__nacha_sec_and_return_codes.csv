@@ -1,0 +1,52 @@
+code_type,code,name,category,return_timeframe_days,reinitiation_allowed,description
+SEC,PPD,Prearranged Payment and Deposit,Consumer,60,True,"Consumer debit or credit entries based on standing or single-entry written authorization (payroll, utility autopay)."
+SEC,CCD,Corporate Credit or Debit,Corporate,2,True,Business-to-business funds transfer or consolidation with optional single addenda record.
+SEC,WEB,Internet-Initiated/Mobile Entry,Consumer,60,True,Consumer debit or credit authorized via the internet or mobile device; requires fraudulent transaction detection.
+SEC,TEL,Telephone-Initiated Entry,Consumer,60,True,Single or recurring consumer debit authorized orally via telephone with recording or written notice.
+SEC,IAT,International ACH Transaction,Cross-Border,60,True,Cross-border payment with mandatory 7+ addenda records for OFAC/FinCEN Travel Rule screening.
+SEC,CTX,Corporate Trade Exchange,Corporate,2,True,"B2B payment supporting up to 9,999 ANSI ASC X12 EDI addenda records for remittance detail."
+SEC,ARC,Accounts Receivable Entry,Check Conversion,60,False,Single-entry consumer debit converting a mailed check received at a lockbox into an ACH debit.
+SEC,BOC,Back Office Conversion,Check Conversion,60,False,Single-entry debit converting a check accepted at point-of-purchase during back-office processing.
+SEC,POP,Point-of-Purchase Entry,Check Conversion,60,False,In-person check converted to ACH debit at register and voided check returned to customer.
+SEC,RCK,Re-presented Check Entry,Check Conversion,60,True,Electronic re-presentment of a paper check previously returned for insufficient or uncollected funds.
+SEC,CIE,Customer Initiated Entry,Consumer,2,False,"Consumer-initiated credit entry (e.g., online bank bill-pay) pushed to a biller."
+SEC,XCK,Destroyed Check Entry,Check Conversion,60,False,Debit entry used by a collecting bank when eligible paper checks are destroyed in transit.
+RETURN,R01,Insufficient Funds,NSF / Funds,2,True,Available balance is insufficient to cover the dollar value of the debit entry (max 2 reinitiations within 180 days).
+RETURN,R02,Account Closed,Account Status,2,False,Previously active account has been closed by the customer or RDFI.
+RETURN,R03,No Account / Unable to Locate Account,Account Status,2,False,"Account number structure is valid, but does not correspond to an active account or name mismatch."
+RETURN,R04,Invalid Account Number Structure,Formatting,2,False,Account number fails check-digit validation or contains invalid characters/length.
+RETURN,R05,Unauthorized Debit to Consumer Account Using Corporate SEC,Unauthorized,60,False,CCD or CTX debit posted to a consumer account without authorization.
+RETURN,R06,Returned per ODFI's Request,Administrative,2,False,ODFI requested RDFI to return an erroneous entry.
+RETURN,R07,Authorization Revoked by Customer,Unauthorized,60,False,Consumer previously authorized recurring debit but subsequently revoked authorization (WSUD required).
+RETURN,R08,Payment Stopped,Stop Payment,2,False,Receiver placed a stop-payment order on a single or recurring debit entry.
+RETURN,R09,Uncollected Funds,NSF / Funds,2,True,"Ledger balance covers debit, but collected/available balance is insufficient (max 2 reinitiations within 180 days)."
+RETURN,R10,Customer Advises Originator Is Not Known / Not Authorized,Unauthorized,60,False,Consumer asserts no relationship or authorization with Originator (requires Written Statement of Unauthorized Debit).
+RETURN,R11,Customer Advises Entry Not in Accordance with Terms,Error / Dispute,60,True,"Authorized relationship exists, but amount or debit date violates terms of authorization."
+RETURN,R12,Account Sold to Another DFI,Account Status,2,False,RDFI no longer holds the account because the branch/portfolio was sold.
+RETURN,R13,Invalid ACH Routing Number,Routing,2,False,Routing number is not a valid ACH participant or fails ABA modulus-10 checksum.
+RETURN,R14,Representative Payee Deceased or Unable to Continue,Deceased,2,False,Representative payee authorized to accept benefit entries is deceased or incapacitated.
+RETURN,R15,Beneficiary or Account Holder Deceased,Deceased,2,False,Deceased account holder or benefit beneficiary.
+RETURN,R16,Account Frozen / Entry Returned per OFAC Instruction,Compliance / Legal,2,False,"Access to account restricted by legal levy, court order, or OFAC sanctions."
+RETURN,R17,File Record Edit Criteria,Formatting / Fraud,2,False,Field cannot be processed by RDFI or returned due to questionable/fraudulent entry.
+RETURN,R20,Non-Transaction Account,Account Status,2,False,"Account does not permit ACH debits/credits (e.g., restricted savings, CD, or loan account)."
+RETURN,R21,Invalid Company Identification,Formatting,2,False,Company Identification field in Batch Header is invalid for CIE/originator.
+RETURN,R22,Invalid Individual ID Number,Formatting,2,False,Individual ID check digit failed in CIE/MTE entry.
+RETURN,R23,Credit Entry Refused by Receiver,Refused,2,False,"Receiver declined to accept an incoming credit entry (e.g., disputed payoff amount)."
+RETURN,R24,Duplicate Entry,Duplicate,2,False,"RDFI received an identical trace number, amount, and account entry."
+RETURN,R29,Corporate Customer Advises Not Authorized,Unauthorized,2,False,Corporate receiver notifies RDFI that a CCD/CTX debit was not authorized (strict 2-banking-day window).
+RETURN,R31,Permissible Return Entry (CCD and CTX only),Administrative,60,False,ODFI explicitly agreed to accept a late corporate return.
+RETURN,R33,Return of XCK Entry,Check Conversion,60,False,RDFI returns a Destroyed Check Entry at its discretion.
+RETURN,R37,Source Document Presented for Payment,Check Conversion,60,False,Original paper check from ARC/BOC/POP was also presented for payment.
+RETURN,R38,Stop Payment on Source Document,Check Conversion,60,False,Stop payment placed on source check prior to ARC/BOC conversion.
+RETURN,R39,Improper Source Document / Source Document Presented,Check Conversion,60,False,Ineligible source check converted to ARC/BOC/POP.
+RETURN,R50,State Law Affecting RCK Acceptance,Check Conversion,60,False,RDFI located in state prohibiting RCK or requiring return of physical item.
+RETURN,R51,Item Related to RCK Entry Is Ineligible,Check Conversion,60,False,"RCK entry fails eligibility rules (e.g., over $2,500 or >180 days old)."
+RETURN,R52,Stop Payment on Item Related to RCK Entry,Check Conversion,60,False,Receiver placed a stop payment on the underlying check.
+RETURN,R61,Misrouted Return,Dishonored,5,False,Dishonored return: RDFI sent return to wrong ODFI.
+RETURN,R67,Duplicate Return,Dishonored,5,False,Dishonored return: ODFI received more than one return for the same entry.
+RETURN,R68,Untimely Return,Dishonored,5,False,Dishonored return: RDFI returned entry outside NACHA timeframe.
+RETURN,R80,IAT Entry Coding Error,Cross-Border IAT,2,False,Mandatory IAT addenda fields missing or malformed.
+RETURN,R81,Non-Participant in IAT Program,Cross-Border IAT,2,False,Gateway/DFI does not support IAT entries.
+RETURN,R82,Invalid Foreign Receiving DFI Identification,Cross-Border IAT,2,False,Foreign RDFI BIC/routing identifier invalid.
+RETURN,R84,Entry Not Processed by Gateway,Cross-Border IAT,2,False,Cross-border gateway rejected entry due to foreign compliance/processing rules.
+RETURN,R85,Incorrectly Coded Outbound International Payment,Cross-Border IAT,2,False,Outbound cross-border payment coded as domestic SEC instead of IAT.

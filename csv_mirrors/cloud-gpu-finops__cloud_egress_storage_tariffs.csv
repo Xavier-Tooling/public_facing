@@ -1,0 +1,25 @@
+id,provider,service_tier,storage_usd_per_gb_mo,egress_internet_usd_per_gb,free_egress_gb_mo,class_a_ops_usd_per_million,class_b_ops_usd_per_million,min_storage_days
+aws-s3-standard,AWS,"S3 Standard (us-east-1, first 50 TB)",0.0230,0.0900,100,5.00,0.40,0
+aws-s3-ia,AWS,S3 Standard-IA (us-east-1),0.0125,0.0900,100,10.00,1.00,30
+aws-s3-glacier-ir,AWS,S3 Glacier Instant Retrieval,0.0040,0.0900,100,20.00,10.00,90
+aws-ec2-egress,AWS,"EC2 Internet Egress (us-east-1, 0-10 TB)",0.0800,0.0900,100,0.00,0.00,0
+aws-cloudfront-na-eu,AWS,"CloudFront CDN (NA/EU, first 10 TB)",0.0000,0.0850,1000,1.00,0.75,0
+gcp-gcs-standard,GCP,Cloud Storage Standard (us-central1),0.0200,0.1200,100,5.00,0.40,0
+gcp-gcs-nearline,GCP,Cloud Storage Nearline (us-central1),0.0100,0.1200,100,10.00,1.00,30
+gcp-gcs-standard-tier-egress,GCP,GCP Standard Network Tier Egress (NA),0.0200,0.0850,200,5.00,0.40,0
+azure-blob-hot-lrs,Azure,Blob Storage Hot LRS (East US),0.0184,0.0870,100,6.50,0.50,0
+azure-blob-cool-lrs,Azure,Blob Storage Cool LRS (East US),0.0100,0.0870,100,10.00,1.00,30
+cloudflare-r2-standard,Cloudflare,R2 Standard Object Storage,0.0150,0.0000,999999999,4.50,0.36,0
+cloudflare-r2-ia,Cloudflare,R2 Infrequent Access,0.0100,0.0000,999999999,9.00,0.90,30
+backblaze-b2,Backblaze,B2 Cloud Storage (3x stored free egress),0.0060,0.0100,3000,0.00,0.40,0
+wasabi-hot,Wasabi,"Hot Cloud Storage (1 TB min, 90d min)",0.00699,0.0000,1000,0.00,0.00,90
+hetzner-object-storage,Hetzner,Object Storage (Base 1 TB + overage),0.0055,0.0012,1000,0.00,0.00,0
+hetzner-cloud-egress-eu,Hetzner,"Cloud VPS Egress (EU, 20 TB incl.)",0.0520,0.0011,20000,0.00,0.00,0
+digitalocean-spaces,DigitalOcean,Spaces Object Storage (250 GB + 1 TB base),0.0200,0.0100,1000,0.00,0.00,0
+oci-object-standard,Oracle Cloud,OCI Object Storage Standard,0.0255,0.0085,10000,3.40,3.40,0
+akamai-linode-obj,Akamai Linode,Object Storage,0.0200,0.0050,1000,0.00,0.00,0
+tigris-standard,Tigris,Globally Distributed Object Storage,0.0200,0.0000,999999999,5.00,0.50,0
+neon-postgres-scale,Neon,Serverless Postgres Storage (Scale),0.3500,0.0900,100,0.00,0.00,0
+motherduck-managed,MotherDuck,Managed DuckDB Storage,0.1000,0.0000,999999999,0.00,0.00,0
+clickhouse-cloud-storage,ClickHouse Cloud,Compressed Object Storage (AWS us-east-1),0.0253,0.1150,0,0.00,0.00,0
+snowflake-ondemand,Snowflake,On-Demand Compressed Storage (AWS us-east-1),0.0230,0.0900,0,0.00,0.00,0

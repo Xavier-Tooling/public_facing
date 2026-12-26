@@ -1,0 +1,19 @@
+id,brand,mix_name,salinity_ppt,sg,ca_ppm,alk_dkh,mg_ppm,k_ppm,g_per_l_35ppt,mix_style
+instant-ocean-sea-salt,Instant Ocean,Sea Salt,35.0,1.0264,400,11.0,1350,380,38.5,elevated_alk
+instant-ocean-reef-crystals,Instant Ocean,Reef Crystals,35.0,1.0264,490,12.0,1440,400,39.0,elevated_reef
+red-sea-blue-bucket,Red Sea,Sea Salt (Blue Bucket),35.0,1.0264,430,8.0,1280,390,38.2,natural_nsw
+red-sea-coral-pro,Red Sea,Coral Pro (Black Bucket),35.0,1.0264,465,12.0,1390,400,38.2,elevated_reef
+tropic-marin-pro-reef,Tropic Marin,Pro-Reef,35.0,1.0264,440,7.5,1350,395,38.8,natural_nsw
+tropic-marin-classic,Tropic Marin,Classic Sea Salt,35.0,1.0264,390,9.5,1260,385,38.5,natural_nsw
+tropic-marin-syn-biotic,Tropic Marin,Syn-Biotic,35.0,1.0264,430,8.5,1330,395,38.8,natural_nsw
+fritz-rpm-blue,Fritz Aquatics,FritzPRO RPM (Blue Box),35.0,1.0264,430,8.5,1380,400,38.0,natural_nsw
+fritz-rpm-red,Fritz Aquatics,FritzPRO RPM High Alk (Red Box),35.0,1.0264,440,11.0,1400,400,38.0,elevated_reef
+aquaforest-reef-salt,Aquaforest,Reef Salt,35.0,1.0264,440,8.0,1360,395,39.0,natural_nsw
+aquaforest-sea-salt,Aquaforest,Sea Salt,35.0,1.0264,380,8.5,1250,380,38.0,natural_nsw
+aquaforest-hybrid-pro,Aquaforest,Hybrid Pro Salt,35.0,1.0264,435,8.0,1350,395,39.0,natural_nsw
+nyos-pure,Nyos,Pure,35.0,1.0264,425,8.5,1330,395,38.5,natural_nsw
+brightwell-neomarine,Brightwell Aquatics,NeoMarine,35.0,1.0264,415,7.5,1290,395,38.0,natural_nsw
+esv-b-ionic,ESV,B-Ionic Seawater System,35.0,1.0264,450,9.0,1400,400,38.0,natural_nsw
+fauna-marin-pro,Fauna Marin,Professional Sea Salt,35.0,1.0264,430,8.2,1310,395,38.5,natural_nsw
+seachem-reef-salt,Seachem,Reef Salt,35.0,1.0264,460,9.5,1320,390,38.5,elevated_reef
+hw-marinemix-reefer,HW-Wiegandt,Marinemix Reefer,35.0,1.0264,445,9.0,1380,395,38.5,natural_nsw

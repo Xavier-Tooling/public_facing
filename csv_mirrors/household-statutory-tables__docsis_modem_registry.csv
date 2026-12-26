@@ -1,0 +1,8 @@
+model_number,aliases,chipset,puma_flaw_severity,mid_split_certified_isps
+SB6190,"[""ARRISSB6190"", ""SB6190""]",Intel Puma 6,CRITICAL_PUMA6,[]
+TG1682G,"[""TG1682G"", ""ARRISTG1682G""]",Intel Puma 6,CRITICAL_PUMA6,[]
+CGM4140COM,"[""CGM4140COM"", ""XFINITYXB6"", ""XB6""]",Intel Puma 7,WARN_PUMA7,[]
+CODA56,"[""HITRONCODA56"", ""CODA56""]",Broadcom,NONE,"[""XFINITY"", ""SPECTRUM"", ""COX""]"
+S33,"[""ARRISS33"", ""S33""]",Broadcom,NONE,"[""COX"", ""SPECTRUM""]"
+CM3000,"[""NETGEARCM3000"", ""CM3000""]",Broadcom,NONE,"[""XFINITY"", ""COX"", ""SPECTRUM""]"
+XB8,"[""XFINITYXB8"", ""XB8"", ""CGM4981COM""]",Broadcom,NONE,"[""XFINITY""]"

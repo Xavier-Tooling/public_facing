@@ -1,0 +1,33 @@
+iata,airline,region,carryon_cm,carryon_in,carryon_weight_kg,personal_cm,personal_in,basic_econ_carryon,strictness
+UA,United Airlines,US,"[56, 35, 22]","[22.0, 14.0, 9.0]",,"[43, 25, 22]","[17.0, 10.0, 9.0]",False,moderate
+DL,Delta Air Lines,US,"[56, 35, 23]","[22.0, 14.0, 9.0]",,"[43, 33, 20]","[17.0, 13.0, 8.0]",True,moderate
+AA,American Airlines,US,"[56, 36, 23]","[22.0, 14.0, 9.0]",,"[45, 35, 20]","[18.0, 14.0, 8.0]",True,moderate
+WN,Southwest Airlines,US,"[61, 41, 25]","[24.0, 16.0, 10.0]",,"[47, 34, 22]","[18.5, 13.5, 8.5]",True,lenient
+AS,Alaska Airlines,US,"[56, 36, 23]","[22.0, 14.0, 9.0]",,"[43, 33, 20]","[17.0, 13.0, 8.0]",True,moderate
+B6,JetBlue Airways,US,"[56, 36, 23]","[22.0, 14.0, 9.0]",,"[43, 33, 20]","[17.0, 13.0, 8.0]",True,moderate
+NK,Spirit Airlines,US,"[56, 46, 25]","[22.0, 18.0, 10.0]",,"[45, 35, 20]","[18.0, 14.0, 8.0]",False,strict
+F9,Frontier Airlines,US,"[61, 41, 25]","[24.0, 16.0, 10.0]",16,"[45, 35, 20]","[18.0, 14.0, 8.0]",False,strict
+HA,Hawaiian Airlines,US,"[56, 36, 23]","[22.0, 14.0, 9.0]",11.5,"[43, 33, 20]","[17.0, 13.0, 8.0]",True,moderate
+AC,Air Canada,Canada,"[55, 40, 23]","[21.5, 15.5, 9.0]",,"[43, 33, 16]","[17.0, 13.0, 6.0]",False,strict
+WS,WestJet,Canada,"[53, 38, 23]","[21.0, 15.0, 9.0]",,"[41, 33, 15]","[16.0, 13.0, 6.0]",False,strict
+FR,Ryanair,EU,"[55, 40, 20]","[21.6, 15.7, 7.9]",10,"[40, 25, 20]","[15.7, 9.8, 7.9]",False,very_strict
+U2,easyJet,EU,"[56, 45, 25]","[22.0, 17.7, 9.8]",15,"[45, 36, 20]","[17.7, 14.2, 7.9]",False,very_strict
+W6,Wizz Air,EU,"[55, 40, 23]","[21.6, 15.7, 9.0]",10,"[40, 30, 20]","[15.7, 11.8, 7.9]",False,very_strict
+LH,Lufthansa,EU,"[55, 40, 23]","[21.6, 15.7, 9.0]",8,"[40, 30, 10]","[15.7, 11.8, 3.9]",True,strict
+BA,British Airways,UK,"[56, 45, 25]","[22.0, 17.7, 9.8]",23,"[40, 30, 15]","[15.7, 11.8, 5.9]",True,moderate
+AF,Air France,EU,"[55, 35, 25]","[21.6, 13.8, 9.8]",12,"[40, 30, 15]","[15.7, 11.8, 5.9]",True,strict
+KL,KLM Royal Dutch Airlines,EU,"[55, 35, 25]","[21.6, 13.8, 9.8]",12,"[40, 30, 15]","[15.7, 11.8, 5.9]",True,strict
+IB,Iberia,EU,"[56, 40, 25]","[22.0, 15.7, 9.8]",10,"[40, 30, 15]","[15.7, 11.8, 5.9]",True,moderate
+LX,SWISS,EU,"[55, 40, 23]","[21.6, 15.7, 9.0]",8,"[40, 30, 10]","[15.7, 11.8, 3.9]",True,strict
+SK,SAS Scandinavian Airlines,EU,"[55, 40, 23]","[21.6, 15.7, 9.0]",8,"[40, 30, 15]","[15.7, 11.8, 5.9]",False,strict
+EI,Aer Lingus,EU,"[55, 40, 24]","[21.6, 15.7, 9.4]",10,"[33, 25, 20]","[13.0, 9.8, 7.9]",True,moderate
+VS,Virgin Atlantic,UK,"[56, 36, 23]","[22.0, 14.2, 9.0]",10,"[40, 30, 15]","[15.7, 11.8, 5.9]",True,moderate
+NH,ANA All Nippon Airways,Asia-Pacific,"[55, 40, 25]","[21.6, 15.7, 9.8]",10,"[40, 30, 15]","[15.7, 11.8, 5.9]",True,strict
+JL,Japan Airlines (JAL),Asia-Pacific,"[55, 40, 25]","[21.6, 15.7, 9.8]",10,"[40, 30, 15]","[15.7, 11.8, 5.9]",True,strict
+QF,Qantas,Asia-Pacific,"[56, 36, 23]","[22.0, 14.2, 9.0]",7,"[40, 30, 15]","[15.7, 11.8, 5.9]",True,strict
+SQ,Singapore Airlines,Asia-Pacific,"[55, 40, 20]","[21.6, 15.7, 7.9]",7,"[40, 30, 10]","[15.7, 11.8, 3.9]",True,strict
+CX,Cathay Pacific,Asia-Pacific,"[56, 36, 23]","[22.0, 14.2, 9.0]",7,"[40, 30, 15]","[15.7, 11.8, 5.9]",True,strict
+KE,Korean Air,Asia-Pacific,"[55, 40, 20]","[21.6, 15.7, 7.9]",10,"[40, 30, 15]","[15.7, 11.8, 5.9]",True,moderate
+EK,Emirates,Middle East,"[55, 38, 22]","[21.6, 15.0, 8.7]",7,"[40, 30, 15]","[15.7, 11.8, 5.9]",True,strict
+QR,Qatar Airways,Middle East,"[50, 37, 25]","[19.7, 14.6, 9.8]",7,"[40, 30, 15]","[15.7, 11.8, 5.9]",True,strict
+TK,Turkish Airlines,Europe/Middle East,"[55, 40, 23]","[21.6, 15.7, 9.0]",8,"[40, 30, 15]","[15.7, 11.8, 5.9]",True,moderate

@@ -1,0 +1,6 @@
+ahri_ref_id,brand,outdoor_model,indoor_model,rated_tons,seer2,hspf2,cap_47f_btuh,cop_47f,cap_17f_btuh,cop_17f,cap_5f_btuh,cop_5f,lockout_temp_f,doe_cchp_qualified
+209814201,HyperHeat-Ref,MUZ-FS18NAH,MSZ-FS18NA,3.0,21.0,10.5,36000,3.9,34000,2.8,30000,2.1,-15,True
+210445812,ColdClimate-Pro,SUZ-KA36NAHZ,SVZ-KP36NA,3.0,18.5,9.8,36000,3.7,32500,2.6,27500,1.95,-13,True
+208991004,Standard-Inverter,STD-HP36-20S,AHU-36V,3.0,20.0,8.4,36000,3.6,21000,2.3,14000,1.6,5,False
+211209331,Arctic-2Ton-Ref,CCHP-24-V2,CCHP-AH24,2.0,20.5,10.2,24000,4.0,22500,2.9,19200,2.15,-15,True
+207712445,BuilderGrade-15S,BG-15HP48,BG-AH48,4.0,15.2,7.8,46500,3.3,26000,2.1,16000,1.45,10,False

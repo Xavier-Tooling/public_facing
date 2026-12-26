@@ -1,0 +1,5 @@
+gtin14_prefixes,private_label_name,retail_chain,oem_brand_name,oem_manufacturer,modality,fda_510k_number,polymer_usan,water_content_pct,dk_t,base_curve_mm,diameter_mm,replacement_schedule,lenses_per_box,benchmark_online_box_cents
+"[""00822754100012""]",Aquaclear Monthly,America's Best,Biofinity,CooperVision,SPHERICAL,K061964,comfilcon A,48,160,[8.6],14.0,MONTHLY,6,3500
+"[""00822754100029""]",Aquaclear Toric,America's Best,Biofinity Toric,CooperVision,TORIC,K061964,comfilcon A,48,116,[8.7],14.5,MONTHLY,6,4900
+"[""00822754200019""]",Kirkland Signature Daily,Costco Optical,MyDay,CooperVision,SPHERICAL,K140653,stenfilcon A,54,100,[8.4],14.2,DAILY,90,5400
+"[""00822754300016""]",Mediflex Monthly,Regional Optometry,Biofinity,CooperVision,SPHERICAL,K061964,comfilcon A,48,160,[8.6],14.0,MONTHLY,6,3500

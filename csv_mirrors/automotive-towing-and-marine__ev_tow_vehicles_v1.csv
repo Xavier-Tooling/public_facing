@@ -1,0 +1,21 @@
+id,make,model,trim,usable_kwh,cda_m2,curb_weight_lb,max_tow_lb,peak_dc_kw,epa_range_mi,architecture_v
+rivian-r1t-dual-max,Rivian,R1T,Dual Max (Gen 2),141.5,0.96,7060,11000,220,420,400
+rivian-r1t-tri-max,Rivian,R1T,Tri Max (Gen 2),141.5,0.96,7170,11000,220,371,400
+rivian-r1s-dual-max,Rivian,R1S,Dual Max (Gen 2),141.5,0.99,6980,7700,220,410,400
+ford-f150-lightning-er,Ford,F-150 Lightning,Extended Range AWD,131.0,1.38,6590,10000,155,320,400
+ford-f150-lightning-sr,Ford,F-150 Lightning,Standard Range AWD,98.0,1.38,6171,7700,120,240,400
+chevy-silverado-ev-rst,Chevrolet,Silverado EV,RST First Edition (Max),205.0,1.18,8530,10000,350,440,800
+chevy-silverado-ev-4wt,Chevrolet,Silverado EV,4WT Fleet Max,205.0,1.18,8500,10000,350,450,800
+gmc-sierra-ev-denali,GMC,Sierra EV,Denali Max Range,205.0,1.2,8620,10500,350,460,800
+gmc-hummer-ev-pickup-3x,GMC,Hummer EV Pickup,3X 24-Module,205.0,1.72,9063,8500,350,381,800
+tesla-cybertruck-awd,Tesla,Cybertruck,Dual Motor AWD,123.0,1.15,6603,11000,250,325,800
+tesla-cybertruck-cyberbeast,Tesla,Cybertruck,Tri Motor Cyberbeast,123.0,1.15,6843,11000,250,301,800
+tesla-model-x-awd,Tesla,Model X,Dual Motor AWD,95.0,0.67,5185,5000,250,335,400
+tesla-model-y-lr-awd,Tesla,Model Y,Long Range AWD (Tow Pkg),75.0,0.62,4398,3500,250,311,400
+kia-ev9-land-awd,Kia,EV9,Land / GT-Line AWD,99.8,0.87,5794,5000,210,280,800
+hyundai-ioniq5-lr-awd,Hyundai,Ioniq 5,Long Range AWD (84 kWh),84.0,0.77,4662,2700,260,290,800
+hyundai-ioniq9-awd,Hyundai,Ioniq 9,Performance AWD,110.3,0.82,5920,5000,235,311,800
+bmw-ix-xdrive50,BMW,iX,xDrive50,105.2,0.71,5659,5500,195,307,400
+volvo-ex90-twin,Volvo,EX90,Twin Motor AWD,107.0,0.84,6146,4850,250,310,400
+polestar-3-lr-dm,Polestar,3,Long Range Dual Motor,107.0,0.76,5696,3500,250,315,400
+lucid-gravity-gt,Lucid,Gravity,Grand Touring,120.0,0.69,5800,6000,350,450,900

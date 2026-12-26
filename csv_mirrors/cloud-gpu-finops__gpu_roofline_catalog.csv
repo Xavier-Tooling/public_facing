@@ -1,0 +1,25 @@
+id,name,vendor,architecture,vram_gb,memory_type,memory_bandwidth_gb_s,bf16_tflops_dense,fp8_tflops_dense,fp4_tflops_dense,tdp_w,typical_cloud_usd_per_hr,interconnect,ridge_point_bf16_flops_per_byte
+nvidia-rtx-3090,NVIDIA GeForce RTX 3090,NVIDIA,Ampere,24,GDDR6X,936,71.0,,,350,0.39,PCIe 4.0 x16 / NVLink,75.9
+nvidia-rtx-3090-ti,NVIDIA GeForce RTX 3090 Ti,NVIDIA,Ampere,24,GDDR6X,1008,80.0,,,450,0.45,PCIe 4.0 x16 / NVLink,79.4
+nvidia-rtx-4080-super,NVIDIA GeForce RTX 4080 Super,NVIDIA,Ada Lovelace,16,GDDR6X,736,104.0,208.0,,320,0.48,PCIe 4.0 x16,141.3
+nvidia-rtx-4090,NVIDIA GeForce RTX 4090,NVIDIA,Ada Lovelace,24,GDDR6X,1008,165.2,330.3,,450,0.69,PCIe 4.0 x16,163.9
+nvidia-rtx-5080,NVIDIA GeForce RTX 5080,NVIDIA,Blackwell,16,GDDR7,960,112.6,225.2,450.4,360,0.65,PCIe 5.0 x16,117.3
+nvidia-rtx-5090,NVIDIA GeForce RTX 5090,NVIDIA,Blackwell,32,GDDR7,1792,209.5,419.0,838.0,575,1.15,PCIe 5.0 x16,116.9
+nvidia-l4,NVIDIA L4,NVIDIA,Ada Lovelace,24,GDDR6,300,121.0,242.0,,72,0.75,PCIe 4.0 x16,403.3
+nvidia-l40s,NVIDIA L40S,NVIDIA,Ada Lovelace,48,GDDR6 ECC,864,362.0,733.0,,350,1.14,PCIe 4.0 x16,419.0
+nvidia-rtx-6000-ada,NVIDIA RTX 6000 Ada Generation,NVIDIA,Ada Lovelace,48,GDDR6 ECC,960,364.2,728.5,,300,0.99,PCIe 4.0 x16,379.4
+nvidia-a10g,NVIDIA A10G,NVIDIA,Ampere,24,GDDR6,600,125.0,,,150,1.01,PCIe 4.0 x16,208.3
+nvidia-a100-40gb-pcie,NVIDIA A100 40GB PCIe,NVIDIA,Ampere,40,HBM2,1555,312.0,,,250,1.59,PCIe 4.0 x16,200.6
+nvidia-a100-80gb-pcie,NVIDIA A100 80GB PCIe,NVIDIA,Ampere,80,HBM2e,1935,312.0,,,300,1.89,PCIe 4.0 x16,161.2
+nvidia-a100-80gb-sxm4,NVIDIA A100 80GB SXM4,NVIDIA,Ampere,80,HBM2e,2039,312.0,,,400,2.09,NVLink 3.0 (600 GB/s),153.0
+nvidia-h100-80gb-pcie,NVIDIA H100 80GB PCIe,NVIDIA,Hopper,80,HBM3,2000,756.0,1513.0,,350,2.49,PCIe 5.0 x16,378.0
+nvidia-h100-80gb-sxm5,NVIDIA H100 80GB SXM5,NVIDIA,Hopper,80,HBM3,3350,989.0,1979.0,,700,3.09,NVLink 4.0 (900 GB/s),295.2
+nvidia-h200-141gb-sxm,NVIDIA H200 141GB SXM,NVIDIA,Hopper,141,HBM3e,4800,989.0,1979.0,,700,3.99,NVLink 4.0 (900 GB/s),206.0
+nvidia-b200-192gb-sxm,NVIDIA B200 192GB SXM,NVIDIA,Blackwell,192,HBM3e,8000,2250.0,4500.0,9000.0,1000,6.50,NVLink 5.0 (1800 GB/s),281.2
+amd-mi300x,AMD Instinct MI300X,AMD,CDNA 3,192,HBM3,5300,1307.4,2614.9,,750,3.29,Infinity Fabric (896 GB/s),246.7
+amd-mi325x,AMD Instinct MI325X,AMD,CDNA 3,256,HBM3e,6000,1307.4,2614.9,,1000,3.89,Infinity Fabric (896 GB/s),217.9
+apple-m2-max-96gb,"Apple M2 Max (38-core GPU, 96GB)",Apple,Apple Silicon M2,96,LPDDR5 Unified,400,13.6,,,60,,Unified Memory,34.0
+apple-m2-ultra-192gb,"Apple M2 Ultra (76-core GPU, 192GB)",Apple,Apple Silicon M2,192,LPDDR5 Unified,800,27.2,,,120,,UltraFusion Unified Memory,34.0
+apple-m3-max-128gb,"Apple M3 Max (40-core GPU, 128GB)",Apple,Apple Silicon M3,128,LPDDR5 Unified,400,14.2,,,65,,Unified Memory,35.5
+apple-m4-max-128gb,"Apple M4 Max (40-core GPU, 128GB)",Apple,Apple Silicon M4,128,LPDDR5X Unified,546,18.4,,,70,,Unified Memory,33.7
+apple-m3-ultra-512gb,"Apple M3 Ultra (80-core GPU, 512GB)",Apple,Apple Silicon M3,512,LPDDR5 Unified,819,28.4,,,140,,UltraFusion Unified Memory,34.7

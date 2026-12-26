@@ -1,0 +1,37 @@
+id,name,brand,foam_type,foam_compound,category
+nike-vaporfly-3,Nike Vaporfly 3,Nike,PEBA,ZoomX (PEBA),Marathon Racer
+nike-alphafly-3,Nike Alphafly 3,Nike,PEBA,ZoomX (PEBA),Marathon Racer
+nike-invincible-3,Nike Invincible 3,Nike,PEBA,ZoomX (PEBA),Max Cushion Trainer
+nike-pegasus-41,Nike Pegasus 41,Nike,SC_EVA,ReactX (TPE/EVA blend),Daily Trainer
+nike-vomero-17,Nike Vomero 17,Nike,PEBA,ZoomX + Cushlon 3.0,Cushioned Daily
+hoka-clifton-9,Hoka Clifton 9,Hoka,STD_EVA,CMEVA,Daily Trainer
+hoka-mach-6,Hoka Mach 6,Hoka,SC_EVA,Supercritical EVA,Tempo Daily
+hoka-mach-x-2,Hoka Mach X 2,Hoka,PEBA,PEBA + Supercritical EVA,Super Trainer
+hoka-cielo-x1,Hoka Cielo X1,Hoka,PEBA,Dual-layer PEBA,Marathon Racer
+hoka-bondi-8,Hoka Bondi 8,Hoka,STD_EVA,Compression-molded EVA,Max Cushion
+saucony-endorphin-speed-4,Saucony Endorphin Speed 4,Saucony,PEBA,PWRRUN PB (Beaded PEBA),Speed / Tempo
+saucony-endorphin-pro-4,Saucony Endorphin Pro 4,Saucony,PEBA,PWRRUN HG + PWRRUN PB,Marathon Racer
+saucony-triumph-22,Saucony Triumph 22,Saucony,PEBA,PWRRUN PB (PEBA),Max Cushion Daily
+saucony-ride-17,Saucony Ride 17,Saucony,ATPU,PWRRUN+ (Beaded TPU),Daily Trainer
+saucony-kinvara-15,Saucony Kinvara 15,Saucony,STD_EVA,PWRRUN (EVA blend),Lightweight Trainer
+asics-novablast-4,ASICS Novablast 4,ASICS,SC_EVA,FF Blast+ Eco,Daily Trainer
+asics-superblast-2,ASICS Superblast 2,ASICS,PEBA,FF Turbo+ (PEBA) + FF Blast+,Super Trainer
+asics-metaspeed-sky-paris,ASICS Metaspeed Sky Paris,ASICS,PEBA,FF Turbo+ (PEBA),Marathon Racer
+asics-gel-nimbus-26,ASICS Gel-Nimbus 26,ASICS,SC_EVA,FF Blast+ Eco,Max Cushion
+asics-gel-kayano-31,ASICS Gel-Kayano 31,ASICS,SC_EVA,FF Blast+ Eco,Stability Trainer
+brooks-ghost-16,Brooks Ghost 16,Brooks,SC_EVA,DNA Loft v3 (Nitrogen EVA),Daily Trainer
+brooks-glycerin-21,Brooks Glycerin 21,Brooks,SC_EVA,DNA Loft v3 (Nitrogen EVA),Max Cushion
+brooks-hyperion-max-2,Brooks Hyperion Max 2,Brooks,SC_EVA,DNA Flash v2 (Nitrogen EVA),Tempo Trainer
+brooks-hyperion-elite-4,Brooks Hyperion Elite 4,Brooks,PEBA,DNA Gold (PEBA),Marathon Racer
+adidas-adios-pro-3,Adidas Adizero Adios Pro 3,Adidas,ATPU,Lightstrike Pro (TPEE/A-TPU class),Marathon Racer
+adidas-boston-12,Adidas Adizero Boston 12,Adidas,ATPU,Lightstrike Pro + Lightstrike 2.0,Tempo Trainer
+adidas-sl2,Adidas Adizero SL2,Adidas,ATPU,Lightstrike Pro core + EVA,Daily Trainer
+adidas-ultraboost-5x,Adidas Ultraboost 5X,Adidas,ATPU,Light Boost (eTPU),Cushioned Daily
+nb-fuelcell-rebel-v4,New Balance FuelCell Rebel v4,New Balance,PEBA,FuelCell (PEBA/EVA blend),Lightweight Daily
+nb-sc-elite-v4,New Balance FuelCell SC Elite v4,New Balance,PEBA,100% PEBA FuelCell,Marathon Racer
+nb-fresh-foam-1080v13,New Balance Fresh Foam X 1080v13,New Balance,STD_EVA,Fresh Foam X (Soft EVA),Max Cushion
+puma-deviate-nitro-3,Puma Deviate Nitro 3,Puma,ATPU,Nitrofoam (Supercritical TPU/PEBA),Tempo / Daily
+puma-deviate-nitro-elite-3,Puma Deviate Nitro Elite 3,Puma,ATPU,Nitrofoam Elite (Aliphatic TPU),Marathon Racer
+on-cloudmonster-2,On Cloudmonster 2,On,SC_EVA,Dual-density Helion (EVA/OBC),Max Cushion
+altra-escalante-4,Altra Escalante 4,Altra,ATPU,Altra EGO (TPU/EVA blend),Zero-Drop Daily
+mizuno-wave-rider-28,Mizuno Wave Rider 28,Mizuno,SC_EVA,Enerzy Nxt (Supercritical EVA),Daily Trainer

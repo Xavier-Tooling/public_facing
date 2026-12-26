@@ -1,0 +1,16 @@
+id,vendor,tier,layers,min_trace_mil,min_space_mil,min_drill_mm,min_annular_ring_mil,vscore_clearance_mm,mouse_bite_drill_mm,mouse_bite_spacing_mm,copper_oz,impedance_control
+jlcpcb-2l-std,JLCPCB,2-Layer Standard,2,5.0,5.0,0.3,5.0,0.4,0.5,0.8,"[1, 2]",False
+jlcpcb-4l-std,JLCPCB,4-Layer Standard (JLC04161H-7628),4,3.5,3.5,0.2,4.0,0.4,0.5,0.8,"[1, 2]",True
+jlcpcb-6l-adv,JLCPCB,6-Layer ENIG / Via-in-Pad,6,3.5,3.5,0.15,3.5,0.4,0.5,0.8,"[1, 2]",True
+pcbway-2l-std,PCBWay,2-Layer Standard,2,6.0,6.0,0.3,5.0,0.45,0.5,0.85,"[1, 2, 3]",False
+pcbway-4l-std,PCBWay,4-Layer Standard,4,4.0,4.0,0.2,4.0,0.45,0.5,0.85,"[1, 2]",True
+pcbway-adv-hdi,PCBWay,Advanced HDI 6-Layer,6,3.0,3.0,0.15,3.0,0.45,0.5,0.85,"[1, 2]",True
+oshpark-2l,OSH Park,2-Layer Prototype,2,6.0,6.0,0.254,5.0,,0.5,0.8,"[1, 2]",False
+oshpark-4l,OSH Park,4-Layer FR408HR,4,5.0,5.0,0.254,4.0,,0.5,0.8,[1],True
+eurocircuits-2l-pool,Eurocircuits,STANDARD Pool 2-Layer (Class 6C),2,5.9,5.9,0.25,4.9,0.5,0.5,0.8,"[1, 2]",False
+eurocircuits-4l-pool,Eurocircuits,STANDARD Pool 4-Layer (Class 8E),4,4.0,4.0,0.2,4.0,0.5,0.5,0.8,"[1, 2]",True
+eurocircuits-rf-6l,Eurocircuits,RF Pool 6-Layer (Isola/Rogers),6,3.5,3.5,0.15,3.5,0.5,0.5,0.8,[1],True
+sierra-4l-std,Sierra Circuits,4-Layer Standard (US ITAR),4,4.0,4.0,0.2,4.0,0.5,0.5,0.8,"[1, 2]",True
+advanced-circuits-4l,Advanced Circuits,4-Layer Standard Spec,4,5.0,5.0,0.25,5.0,0.5,0.5,0.8,"[1, 2]",True
+seeed-fusion-2l,Seeed Fusion,2-Layer Standard,2,6.0,6.0,0.3,5.0,0.4,0.5,0.8,"[1, 2]",False
+aisler-4l-hd,AISLER,4-Layer HD (EU),4,4.0,4.0,0.2,4.0,0.5,0.5,0.8,[1],True

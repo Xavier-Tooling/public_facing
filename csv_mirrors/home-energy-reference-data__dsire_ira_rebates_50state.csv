@@ -1,0 +1,52 @@
+state_code,state_name,state_sales_tax_bps,sales_tax_exempt_categories,heehra_program_status,state_nontaxable_rebates_cents,state_tax_credit_bps,state_tax_credit_cap_cents,last_verified_iso
+AL,Alabama,400,[],OPTED_OUT,{},{},{},2026-11-30
+AK,Alaska,0,[],PENDING_LAUNCH,{},{},{},2026-11-30
+AZ,Arizona,560,"[""SOLAR_PV_BATTERY""]",ACTIVE,{},"{""SOLAR_PV_BATTERY"": 2500}","{""SOLAR_PV_BATTERY"": 100000}",2026-11-30
+AR,Arkansas,650,[],PENDING_LAUNCH,{},{},{},2026-11-30
+CA,California,725,"[""SOLAR_PV_BATTERY""]",ACTIVE,"{""HEAT_PUMP_HVAC"": 100000, ""HEAT_PUMP_WATER_HEATER"": 100000}",{},{},2026-11-30
+CO,Colorado,290,"[""HEAT_PUMP_HVAC"", ""HEAT_PUMP_WATER_HEATER"", ""SOLAR_PV_BATTERY""]",ACTIVE,"{""HEAT_PUMP_HVAC"": 150000}","{""HEAT_PUMP_HVAC"": 1000}","{""HEAT_PUMP_HVAC"": 150000}",2026-11-30
+CT,Connecticut,635,"[""HEAT_PUMP_HVAC"", ""HEAT_PUMP_WATER_HEATER"", ""SOLAR_PV_BATTERY""]",ACTIVE,"{""HEAT_PUMP_HVAC"": 125000}",{},{},2026-11-30
+DE,Delaware,0,[],PENDING_LAUNCH,"{""HEAT_PUMP_HVAC"": 100000}",{},{},2026-11-30
+DC,District of Columbia,600,"[""SOLAR_PV_BATTERY""]",ACTIVE,"{""HEAT_PUMP_HVAC"": 200000}",{},{},2026-11-30
+FL,Florida,600,"[""SOLAR_PV_BATTERY""]",OPTED_OUT,{},{},{},2026-11-30
+GA,Georgia,400,[],ACTIVE,{},{},{},2026-11-30
+HI,Hawaii,400,[],ACTIVE,{},"{""SOLAR_PV_BATTERY"": 3500}","{""SOLAR_PV_BATTERY"": 500000}",2026-11-30
+ID,Idaho,600,[],OPTED_OUT,{},{},{},2026-11-30
+IL,Illinois,625,[],ACTIVE,{},{},{},2026-11-30
+IN,Indiana,700,[],ACTIVE,{},{},{},2026-11-30
+IA,Iowa,600,[],OPTED_OUT,{},{},{},2026-11-30
+KS,Kansas,650,[],OPTED_OUT,{},{},{},2026-11-30
+KY,Kentucky,600,[],PENDING_LAUNCH,{},{},{},2026-11-30
+LA,Louisiana,445,[],OPTED_OUT,{},{},{},2026-11-30
+ME,Maine,550,[],ACTIVE,"{""HEAT_PUMP_HVAC"": 200000, ""HEAT_PUMP_WATER_HEATER"": 85000}",{},{},2026-11-30
+MD,Maryland,600,"[""HEAT_PUMP_HVAC"", ""SOLAR_PV_BATTERY""]",ACTIVE,"{""HEAT_PUMP_HVAC"": 100000}",{},{},2026-11-30
+MA,Massachusetts,625,"[""HEAT_PUMP_HVAC"", ""HEAT_PUMP_WATER_HEATER"", ""SOLAR_PV_BATTERY""]",ACTIVE,"{""HEAT_PUMP_HVAC"": 0}","{""SOLAR_PV_BATTERY"": 1500}","{""SOLAR_PV_BATTERY"": 100000}",2026-11-30
+MI,Michigan,600,[],ACTIVE,{},{},{},2026-11-30
+MN,Minnesota,688,"[""SOLAR_PV_BATTERY""]",ACTIVE,"{""HEAT_PUMP_HVAC"": 100000}",{},{},2026-11-30
+MS,Mississippi,700,[],OPTED_OUT,{},{},{},2026-11-30
+MO,Missouri,423,[],PENDING_LAUNCH,{},{},{},2026-11-30
+MT,Montana,0,[],OPTED_OUT,{},{},{},2026-11-30
+NE,Nebraska,550,[],PENDING_LAUNCH,{},{},{},2026-11-30
+NV,Nevada,685,[],ACTIVE,{},{},{},2026-11-30
+NH,New Hampshire,0,[],PENDING_LAUNCH,{},{},{},2026-11-30
+NJ,New Jersey,663,"[""SOLAR_PV_BATTERY""]",ACTIVE,{},{},{},2026-11-30
+NM,New Mexico,513,[],ACTIVE,{},"{""SOLAR_PV_BATTERY"": 1000}","{""SOLAR_PV_BATTERY"": 600000}",2026-11-30
+NY,New York,400,"[""SOLAR_PV_BATTERY"", ""HEAT_PUMP_HVAC""]",ACTIVE,"{""HEAT_PUMP_HVAC"": 100000}","{""SOLAR_PV_BATTERY"": 2500}","{""SOLAR_PV_BATTERY"": 500000}",2026-11-30
+NC,North Carolina,475,[],ACTIVE,{},{},{},2026-11-30
+ND,North Dakota,500,[],OPTED_OUT,{},{},{},2026-11-30
+OH,Ohio,575,[],OPTED_OUT,{},{},{},2026-11-30
+OK,Oklahoma,450,[],OPTED_OUT,{},{},{},2026-11-30
+OR,Oregon,0,[],ACTIVE,"{""HEAT_PUMP_HVAC"": 150000}",{},{},2026-11-30
+PA,Pennsylvania,600,[],ACTIVE,{},{},{},2026-11-30
+RI,Rhode Island,700,"[""HEAT_PUMP_HVAC"", ""SOLAR_PV_BATTERY""]",ACTIVE,"{""HEAT_PUMP_HVAC"": 120000}",{},{},2026-11-30
+SC,South Carolina,600,[],PENDING_LAUNCH,{},"{""SOLAR_PV_BATTERY"": 2500}","{""SOLAR_PV_BATTERY"": 350000}",2026-11-30
+SD,South Dakota,420,[],OPTED_OUT,{},{},{},2026-11-30
+TN,Tennessee,700,[],PENDING_LAUNCH,{},{},{},2026-11-30
+TX,Texas,625,[],PENDING_LAUNCH,{},{},{},2026-11-30
+UT,Utah,485,[],PENDING_LAUNCH,{},"{""SOLAR_PV_BATTERY"": 2500}","{""SOLAR_PV_BATTERY"": 40000}",2026-11-30
+VT,Vermont,600,"[""HEAT_PUMP_HVAC"", ""HEAT_PUMP_WATER_HEATER""]",ACTIVE,"{""HEAT_PUMP_HVAC"": 100000}",{},{},2026-11-30
+VA,Virginia,530,[],PENDING_LAUNCH,{},{},{},2026-11-30
+WA,Washington,650,"[""SOLAR_PV_BATTERY""]",ACTIVE,{},{},{},2026-11-30
+WV,West Virginia,600,[],OPTED_OUT,{},{},{},2026-11-30
+WI,Wisconsin,500,[],ACTIVE,{},{},{},2026-11-30
+WY,Wyoming,400,[],OPTED_OUT,{},{},{},2026-11-30
