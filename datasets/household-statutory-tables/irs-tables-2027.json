@@ -1,0 +1,47 @@
+{
+  "tax_year": 2027,
+  "source": "IRS Rev. Proc. 2026-35, IRS Notice 2026-66 & SSA 2027 OASDI Announcement (verified 2026-12-25)",
+  "section_402g_base_cents": 2550000,
+  "catchup_50_plus_cents": 850000,
+  "ira_base_cents": 750000,
+  "ira_catchup_50_plus_cents": 110000,
+  "section_401a17_comp_cap_cents": 37500000,
+  "section_415c_limit_cents": 7500000,
+  "standard_deduction_cents": {
+    "single": 1660000,
+    "mfs": 1660000,
+    "mfj": 3320000,
+    "hoh": 2492500
+  },
+  "brackets_cents": {
+    "single": [
+      { "up_to": 1280000, "rate_bps": 1000 },
+      { "up_to": 5202500, "rate_bps": 1200 },
+      { "up_to": 10912500, "rate_bps": 2200 },
+      { "up_to": 20832500, "rate_bps": 2400 },
+      { "up_to": 26455000, "rate_bps": 3200 },
+      { "up_to": 66137500, "rate_bps": 3500 },
+      { "up_to": null, "rate_bps": 3700 }
+    ],
+    "mfj": [
+      { "up_to": 2560000, "rate_bps": 1000 },
+      { "up_to": 10405000, "rate_bps": 1200 },
+      { "up_to": 21825000, "rate_bps": 2200 },
+      { "up_to": 41665000, "rate_bps": 2400 },
+      { "up_to": 52910000, "rate_bps": 3200 },
+      { "up_to": 79365000, "rate_bps": 3500 },
+      { "up_to": null, "rate_bps": 3700 }
+    ]
+  },
+  "fica": {
+    "oasdi_wage_base_cents": 19230000,
+    "max_employee_oasdi_tax_cents": 1192260,
+    "employer_addl_medicare_threshold_cents": 20000000,
+    "addl_medicare_threshold_cents": {
+      "single": 20000000,
+      "mfs": 12500000,
+      "mfj": 25000000,
+      "hoh": 20000000
+    }
+  }
+}
