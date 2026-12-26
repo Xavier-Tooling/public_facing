@@ -26,6 +26,13 @@
       "sha256": "01b7efef2cd4eb0fb293f3fedbc4e9bca942c1de7cd9f47e1c35ab35fbc78d57",
       "bytes": 1594,
       "description": "CMS Medicare DME 13-month capped rental rules and CPAP buyout reference parameters"
+    },
+    {
+      "path": "irs-tables-2027.json",
+      "sha256": "d645665cf19c0237f87e7f1edffbf38112d66e25786ba305b0fbb58f53970843",
+      "size_bytes": 1486,
+      "bytes": 1486,
+      "description": "Tax Year 2027 federal income tax brackets, standard deductions, 401(k)/IRA limits, and SSA OASDI wage base"
     }
   ]
 }
